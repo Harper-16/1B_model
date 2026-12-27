@@ -1,0 +1,27 @@
+Architecture: 1,080,133,632 parameters, resumed checkpoint.
+Device: cpu; rss: 1.66 GB; train tokens: 6,111,580; validation tokens: 325,368
+Steps: 6,000 (from 300); seq-len: 128; batch: 2 (256 tokens/step)
+step   310/6000 | loss 7.3849 | lr 3.00e-03 | 18.0s/step | eta 1703m | rss 4.28 GB
+step   320/6000 | loss 7.2142 | lr 3.00e-03 | 17.9s/step | eta 1691m | rss 4.14 GB
+Architecture: 1,080,133,632 parameters, resumed checkpoint.
+Device: cpu; rss: 1.58 GB; train tokens: 6,111,580; validation tokens: 325,368
+Steps: 6,000 (from 300); seq-len: 128; batch: 2 (256 tokens/step)
+step   310/6000 | loss 7.3849 | lr 3.00e-03 | 22.9s/step | eta 2176m | rss 4.33 GB
+step   320/6000 | loss 7.2142 | lr 3.00e-03 | 25.3s/step | eta 2391m | rss 2.06 GB
+Architecture: 1,080,133,632 parameters, resumed checkpoint.
+Device: cpu; rss: 1.27 GB; train tokens: 6,111,580; validation tokens: 325,368
+Steps: 6,000 (from 300); seq-len: 128; batch: 2 (256 tokens/step)
+step   310/6000 | loss 7.3849 | lr 3.00e-03 | 30.8s/step | eta 2919m | rss 4.08 GB
+Architecture: 1,080,133,632 parameters, resumed checkpoint.
+Device: cpu; rss: 1.12 GB; train tokens: 6,111,580; validation tokens: 325,368
+Steps: 6,000 (from 300); seq-len: 128; batch: 2 (256 tokens/step)
+Architecture: 1,080,133,632 parameters, resumed checkpoint.
+Device: cpu; rss: 1.16 GB; train tokens: 6,111,580; validation tokens: 325,368
+Steps: 6,000 (from 300); seq-len: 128; batch: 2 (256 tokens/step)
+Architecture: 1,080,133,632 parameters, resumed checkpoint.
+Device: cpu; rss: 1.28 GB; train tokens: 6,111,580; validation tokens: 325,368
+Steps: 6,000 (from 300); seq-len: 128; batch: 2 (256 tokens/step)
+Architecture: 1,080,133,632 parameters, resumed checkpoint.
+Device: cpu; rss: 1.26 GB; train tokens: 6,111,580; validation tokens: 325,368
+Steps: 6,000 (from 300); seq-len: 128; batch: 2 (256 tokens/step)
+step   310/6000 | loss 7.3849 | lr 3.00e-03 | 41.6s/step | eta 3948m | rss 3.55 GB

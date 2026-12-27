@@ -1,0 +1,617 @@
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+Loaded 1,080,133,632 parameters; start step 0; rss 3.09 GB; device cpu
+step     1/300 | chat loss 7.3467 | lr 3.00e-04 | 40.6s/step | eta 202m | rss 4.78 GB
+step    10/300 | chat loss 7.6717 | lr 1.50e-03 | 41.4s/step | eta 200m | rss 3.28 GB
+step    20/300 | chat loss 7.6430 | lr 2.97e-03 | 42.5s/step | eta 198m | rss 3.76 GB
+  saved checkpoint at step 25 (rss 3.05 GB)
+step    30/300 | chat loss 6.2753 | lr 2.93e-03 | 44.6s/step | eta 201m | rss 3.36 GB
+step    40/300 | chat loss 7.3142 | lr 2.87e-03 | 42.8s/step | eta 186m | rss 3.19 GB
+step    50/300 | chat loss 7.2922 | lr 2.80e-03 | 38.2s/step | eta 159m | rss 3.75 GB
+  validation loss: 6.5445
+  saved checkpoint at step 50 (rss 3.38 GB)
+step    60/300 | chat loss 5.2683 | lr 2.71e-03 | 36.3s/step | eta 145m | rss 3.44 GB
+step    70/300 | chat loss 6.6815 | lr 2.61e-03 | 36.3s/step | eta 139m | rss 3.40 GB
+  saved checkpoint at step 75 (rss 3.50 GB)
+step    80/300 | chat loss 6.5804 | lr 2.50e-03 | 36.2s/step | eta 133m | rss 3.85 GB
+step    90/300 | chat loss 5.9532 | lr 2.38e-03 | 36.3s/step | eta 127m | rss 3.38 GB
+step   100/300 | chat loss 6.6081 | lr 2.25e-03 | 36.3s/step | eta 121m | rss 3.59 GB
+  validation loss: 5.6122
+  saved checkpoint at step 100 (rss 3.69 GB)
+step   110/300 | chat loss 6.4939 | lr 2.11e-03 | 37.5s/step | eta 119m | rss 3.45 GB
+step   120/300 | chat loss 5.5960 | lr 1.96e-03 | 38.3s/step | eta 115m | rss 3.81 GB
+  saved checkpoint at step 125 (rss 4.19 GB)
+step   130/300 | chat loss 6.5271 | lr 1.81e-03 | 37.4s/step | eta 106m | rss 3.20 GB
+step   140/300 | chat loss 5.0351 | lr 1.66e-03 | 37.3s/step | eta 99m | rss 3.52 GB
+step   150/300 | chat loss 4.9983 | lr 1.50e-03 | 36.5s/step | eta 91m | rss 3.63 GB
+  validation loss: 6.4684
+  saved checkpoint at step 150 (rss 3.46 GB)
+step   160/300 | chat loss 7.3192 | lr 1.34e-03 | 36.1s/step | eta 84m | rss 3.54 GB
+step   170/300 | chat loss 6.4330 | lr 1.19e-03 | 36.3s/step | eta 79m | rss 3.50 GB
+  saved checkpoint at step 175 (rss 4.50 GB)
+step   180/300 | chat loss 6.1551 | lr 1.04e-03 | 36.3s/step | eta 73m | rss 3.43 GB
+step   190/300 | chat loss 6.0252 | lr 8.90e-04 | 36.3s/step | eta 66m | rss 3.59 GB
+step   200/300 | chat loss 6.6996 | lr 7.50e-04 | 36.0s/step | eta 60m | rss 3.47 GB
+  validation loss: 6.3635
+  saved checkpoint at step 200 (rss 3.97 GB)
+step   210/300 | chat loss 6.6001 | lr 6.18e-04 | 36.0s/step | eta 54m | rss 3.44 GB
+step   220/300 | chat loss 6.7322 | lr 4.96e-04 | 35.8s/step | eta 48m | rss 3.62 GB
+  saved checkpoint at step 225 (rss 3.75 GB)
+step   230/300 | chat loss 5.8089 | lr 3.85e-04 | 35.8s/step | eta 42m | rss 3.48 GB
+step   240/300 | chat loss 7.0620 | lr 3.00e-04 | 36.1s/step | eta 36m | rss 3.53 GB
+step   250/300 | chat loss 6.1040 | lr 3.00e-04 | 36.0s/step | eta 30m | rss 3.59 GB
+  validation loss: 5.8232
+  saved checkpoint at step 250 (rss 3.58 GB)
+step   260/300 | chat loss 5.7590 | lr 3.00e-04 | 35.8s/step | eta 24m | rss 3.54 GB
+step   270/300 | chat loss 6.8656 | lr 3.00e-04 | 36.9s/step | eta 18m | rss 3.26 GB
+  saved checkpoint at step 275 (rss 3.86 GB)
+step   280/300 | chat loss 6.8990 | lr 3.00e-04 | 36.9s/step | eta 12m | rss 3.54 GB
+step   290/300 | chat loss 7.2025 | lr 3.00e-04 | 36.4s/step | eta 6m | rss 3.52 GB
+step   300/300 | chat loss 4.8074 | lr 3.00e-04 | 37.1s/step | eta 0m | rss 3.60 GB
+  validation loss: 6.1220
+  saved checkpoint at step 300 (rss 3.75 GB)
+Saved chat-trained model to /home/player6/Model-Az/AE-Assistant/checkpoints/scratch/scratch-1b-chat/final.pt (195.0 min for 300 steps)
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+Loaded 1,080,133,632 parameters; start step 300; rss 4.91 GB; device cpu
+step   310/600 | chat loss 5.6287 | lr 2.99e-03 | 36.1s/step | eta 175m | rss 3.71 GB
+step   320/600 | chat loss 6.1542 | lr 2.97e-03 | 36.8s/step | eta 172m | rss 3.29 GB
+  saved checkpoint at step 325 (rss 3.73 GB)
+step   330/600 | chat loss 2.2469 | lr 2.93e-03 | 38.4s/step | eta 173m | rss 3.68 GB
+step   340/600 | chat loss 5.4370 | lr 2.87e-03 | 37.5s/step | eta 163m | rss 3.29 GB
+step   350/600 | chat loss 5.9851 | lr 2.80e-03 | 35.8s/step | eta 149m | rss 3.44 GB
+  validation loss: 5.7879
+  saved checkpoint at step 350 (rss 3.51 GB)
+step   360/600 | chat loss 4.1648 | lr 2.71e-03 | 35.7s/step | eta 143m | rss 4.02 GB
+step   370/600 | chat loss 5.9021 | lr 2.61e-03 | 35.6s/step | eta 137m | rss 3.36 GB
+  saved checkpoint at step 375 (rss 3.89 GB)
+step   380/600 | chat loss 5.5227 | lr 2.50e-03 | 35.6s/step | eta 130m | rss 3.56 GB
+step   390/600 | chat loss 4.3634 | lr 2.38e-03 | 35.7s/step | eta 125m | rss 3.40 GB
+step   400/600 | chat loss 5.7200 | lr 2.25e-03 | 36.3s/step | eta 121m | rss 3.39 GB
+  validation loss: 4.4484
+  saved checkpoint at step 400 (rss 3.33 GB)
+step   410/600 | chat loss 4.6494 | lr 2.11e-03 | 36.6s/step | eta 116m | rss 3.53 GB
+step   420/600 | chat loss 4.4051 | lr 1.96e-03 | 36.1s/step | eta 108m | rss 3.47 GB
+  saved checkpoint at step 425 (rss 4.42 GB)
+step   430/600 | chat loss 6.0674 | lr 1.81e-03 | 36.1s/step | eta 102m | rss 3.47 GB
+step   440/600 | chat loss 3.0495 | lr 1.66e-03 | 36.4s/step | eta 97m | rss 3.46 GB
+step   450/600 | chat loss 3.2441 | lr 1.50e-03 | 37.2s/step | eta 93m | rss 3.45 GB
+  validation loss: 6.0195
+  saved checkpoint at step 450 (rss 3.92 GB)
+step   460/600 | chat loss 6.4574 | lr 1.34e-03 | 38.2s/step | eta 89m | rss 3.50 GB
+step   470/600 | chat loss 5.7056 | lr 1.19e-03 | 37.1s/step | eta 80m | rss 3.52 GB
+  saved checkpoint at step 475 (rss 4.40 GB)
+step   480/600 | chat loss 5.2791 | lr 1.04e-03 | 36.7s/step | eta 73m | rss 3.44 GB
+step   490/600 | chat loss 5.4952 | lr 8.90e-04 | 36.8s/step | eta 67m | rss 3.40 GB
+step   500/600 | chat loss 6.2857 | lr 7.50e-04 | 36.3s/step | eta 60m | rss 3.46 GB
+  validation loss: 6.1996
+  saved checkpoint at step 500 (rss 3.26 GB)
+step   510/600 | chat loss 5.8191 | lr 6.18e-04 | 36.4s/step | eta 55m | rss 3.35 GB
+step   520/600 | chat loss 6.2899 | lr 4.96e-04 | 36.2s/step | eta 48m | rss 3.39 GB
+  saved checkpoint at step 525 (rss 3.48 GB)
+step   530/600 | chat loss 5.2880 | lr 3.85e-04 | 37.9s/step | eta 44m | rss 3.32 GB
+step   540/600 | chat loss 6.6395 | lr 3.00e-04 | 38.0s/step | eta 38m | rss 3.56 GB
+step   550/600 | chat loss 4.9696 | lr 3.00e-04 | 36.2s/step | eta 30m | rss 3.35 GB
+  validation loss: 5.3912
+  saved checkpoint at step 550 (rss 3.50 GB)
+step   560/600 | chat loss 5.5210 | lr 3.00e-04 | 36.2s/step | eta 24m | rss 3.53 GB
+step   570/600 | chat loss 6.6147 | lr 3.00e-04 | 36.0s/step | eta 18m | rss 3.62 GB
+  saved checkpoint at step 575 (rss 4.05 GB)
+step   580/600 | chat loss 6.2630 | lr 3.00e-04 | 36.9s/step | eta 12m | rss 3.46 GB
+step   590/600 | chat loss 6.7079 | lr 3.00e-04 | 38.0s/step | eta 6m | rss 3.43 GB
+step   600/600 | chat loss 4.6709 | lr 3.00e-04 | 36.9s/step | eta 0m | rss 3.53 GB
+  validation loss: 5.8497
+  saved checkpoint at step 600 (rss 3.56 GB)
+Saved chat-trained model to /home/player6/Model-Az/AE-Assistant/checkpoints/scratch/scratch-1b-chat/final.pt (191.2 min for 300 steps)
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+Loaded 1,080,133,632 parameters; start step 600; rss 4.54 GB; device cpu
+step   610/1000 | chat loss 5.2489 | lr 3.00e-03 | 36.2s/step | eta 235m | rss 4.14 GB
+step   620/1000 | chat loss 5.2060 | lr 2.98e-03 | 35.9s/step | eta 228m | rss 3.74 GB
+  saved checkpoint at step 625 (rss 4.42 GB)
+step   630/1000 | chat loss 1.2124 | lr 2.96e-03 | 36.5s/step | eta 225m | rss 3.47 GB
+step   640/1000 | chat loss 4.5690 | lr 2.93e-03 | 37.6s/step | eta 226m | rss 3.56 GB
+step   650/1000 | chat loss 4.9257 | lr 2.89e-03 | 37.0s/step | eta 216m | rss 3.33 GB
+  validation loss: 5.8406
+  saved checkpoint at step 650 (rss 3.55 GB)
+step   660/1000 | chat loss 3.0035 | lr 2.84e-03 | 36.0s/step | eta 204m | rss 3.33 GB
+step   670/1000 | chat loss 5.2449 | lr 2.78e-03 | 35.8s/step | eta 197m | rss 3.42 GB
+  saved checkpoint at step 675 (rss 4.20 GB)
+step   680/1000 | chat loss 3.7516 | lr 2.71e-03 | 36.0s/step | eta 192m | rss 3.42 GB
+step   690/1000 | chat loss 2.5706 | lr 2.64e-03 | 36.4s/step | eta 188m | rss 3.54 GB
+step   700/1000 | chat loss 4.5895 | lr 2.56e-03 | 37.6s/step | eta 188m | rss 3.49 GB
+  validation loss: 4.4419
+  saved checkpoint at step 700 (rss 3.33 GB)
+step   710/1000 | chat loss 3.9432 | lr 2.47e-03 | 38.4s/step | eta 186m | rss 3.53 GB
+step   720/1000 | chat loss 1.7839 | lr 2.38e-03 | 37.7s/step | eta 176m | rss 3.51 GB
+  saved checkpoint at step 725 (rss 3.85 GB)
+step   730/1000 | chat loss 5.2553 | lr 2.28e-03 | 36.7s/step | eta 165m | rss 3.56 GB
+step   740/1000 | chat loss 1.9035 | lr 2.18e-03 | 36.7s/step | eta 159m | rss 3.47 GB
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+Loaded 1,080,133,632 parameters; start step 725; rss 3.40 GB; device cpu
+step   730/1500 | chat loss 4.6714 | lr 3.00e-03 | 50.0s/step | eta 642m | rss 3.59 GB
+step   740/1500 | chat loss 3.3403 | lr 3.00e-03 | 45.3s/step | eta 573m | rss 3.37 GB
+step   750/1500 | chat loss 4.0711 | lr 2.99e-03 | 41.4s/step | eta 518m | rss 3.26 GB
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+Loaded 1,080,133,632 parameters; start step 725; rss 3.26 GB; device cpu
+step   730/1500 | chat loss 2.7426 | lr 2.00e-03 | 15.4s/step | eta 198m | rss 5.53 GB
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+Loaded 1,080,133,632 parameters; start step 725; rss 4.46 GB; device cpu
+step   730/1500 | chat loss 2.7426 | lr 2.00e-03 | 16.2s/step | eta 208m | rss 5.42 GB
+step   740/1500 | chat loss 4.8470 | lr 2.00e-03 | 15.0s/step | eta 190m | rss 5.41 GB
+step   750/1500 | chat loss 3.4067 | lr 1.99e-03 | 14.0s/step | eta 175m | rss 5.49 GB
+  validation loss: 4.9932
+  saved checkpoint at step 750 (rss 4.17 GB)
+step   760/1500 | chat loss 2.3861 | lr 1.99e-03 | 13.9s/step | eta 172m | rss 5.48 GB
+step   770/1500 | chat loss 3.2768 | lr 1.98e-03 | 13.9s/step | eta 169m | rss 5.48 GB
+  saved checkpoint at step 775 (rss 4.61 GB)
+step   780/1500 | chat loss 1.1204 | lr 1.98e-03 | 13.6s/step | eta 163m | rss 5.46 GB
+step   790/1500 | chat loss 1.7247 | lr 1.97e-03 | 13.7s/step | eta 162m | rss 5.38 GB
+step   800/1500 | chat loss 3.0921 | lr 1.95e-03 | 13.8s/step | eta 160m | rss 5.39 GB
+  validation loss: 7.2398
+  saved checkpoint at step 800 (rss 5.19 GB)
+step   810/1500 | chat loss 3.7935 | lr 1.94e-03 | 13.6s/step | eta 156m | rss 5.38 GB
+step   820/1500 | chat loss 1.9023 | lr 1.93e-03 | 13.6s/step | eta 154m | rss 5.40 GB
+  saved checkpoint at step 825 (rss 4.52 GB)
+step   830/1500 | chat loss 1.2164 | lr 1.91e-03 | 14.7s/step | eta 164m | rss 5.30 GB
+step   840/1500 | chat loss 1.9579 | lr 1.89e-03 | 14.7s/step | eta 161m | rss 5.40 GB
+step   850/1500 | chat loss 1.9538 | lr 1.87e-03 | 14.1s/step | eta 152m | rss 5.40 GB
+  validation loss: 5.1419
+  saved checkpoint at step 850 (rss 4.38 GB)
+step   860/1500 | chat loss 2.4733 | lr 1.85e-03 | 13.8s/step | eta 147m | rss 5.39 GB
+step   870/1500 | chat loss 1.2247 | lr 1.83e-03 | 13.3s/step | eta 140m | rss 5.39 GB
+  saved checkpoint at step 875 (rss 5.31 GB)
+step   880/1500 | chat loss 0.6639 | lr 1.81e-03 | 13.5s/step | eta 140m | rss 5.39 GB
+step   890/1500 | chat loss 1.7689 | lr 1.78e-03 | 13.6s/step | eta 138m | rss 5.40 GB
+step   900/1500 | chat loss 1.3677 | lr 1.76e-03 | 13.7s/step | eta 137m | rss 5.40 GB
+  validation loss: 5.8950
+  saved checkpoint at step 900 (rss 5.34 GB)
+step   910/1500 | chat loss 1.7880 | lr 1.73e-03 | 13.6s/step | eta 134m | rss 5.40 GB
+step   920/1500 | chat loss 3.2154 | lr 1.70e-03 | 13.3s/step | eta 128m | rss 5.40 GB
+  saved checkpoint at step 925 (rss 5.35 GB)
+step   930/1500 | chat loss 1.5822 | lr 1.67e-03 | 13.2s/step | eta 126m | rss 5.42 GB
+step   940/1500 | chat loss 2.0304 | lr 1.64e-03 | 13.5s/step | eta 126m | rss 5.37 GB
+step   950/1500 | chat loss 1.4397 | lr 1.61e-03 | 13.7s/step | eta 126m | rss 5.40 GB
+  validation loss: 6.6761
+  saved checkpoint at step 950 (rss 5.34 GB)
+step   960/1500 | chat loss 0.7793 | lr 1.58e-03 | 13.6s/step | eta 123m | rss 5.42 GB
+step   970/1500 | chat loss 2.0798 | lr 1.55e-03 | 13.6s/step | eta 120m | rss 5.39 GB
+  saved checkpoint at step 975 (rss 5.32 GB)
+step   980/1500 | chat loss 5.2824 | lr 1.51e-03 | 13.5s/step | eta 117m | rss 5.41 GB
+step   990/1500 | chat loss 0.7597 | lr 1.48e-03 | 13.3s/step | eta 113m | rss 5.39 GB
+step  1000/1500 | chat loss 0.5534 | lr 1.44e-03 | 13.3s/step | eta 111m | rss 5.41 GB
+  validation loss: 6.7737
+  saved checkpoint at step 1000 (rss 5.34 GB)
+step  1010/1500 | chat loss 2.5966 | lr 1.40e-03 | 13.5s/step | eta 110m | rss 5.38 GB
+step  1020/1500 | chat loss 8.3448 | lr 1.37e-03 | 13.7s/step | eta 110m | rss 5.40 GB
+  saved checkpoint at step 1025 (rss 4.56 GB)
+step  1030/1500 | chat loss 3.0845 | lr 1.33e-03 | 13.6s/step | eta 107m | rss 5.41 GB
+step  1040/1500 | chat loss 5.1548 | lr 1.29e-03 | 13.6s/step | eta 104m | rss 5.40 GB
+step  1050/1500 | chat loss 1.5947 | lr 1.25e-03 | 13.7s/step | eta 103m | rss 5.39 GB
+  validation loss: 5.7835
+  saved checkpoint at step 1050 (rss 4.66 GB)
+step  1060/1500 | chat loss 4.5410 | lr 1.21e-03 | 13.7s/step | eta 100m | rss 5.41 GB
+step  1070/1500 | chat loss 5.2675 | lr 1.17e-03 | 13.8s/step | eta 99m | rss 5.39 GB
+  saved checkpoint at step 1075 (rss 4.86 GB)
+step  1080/1500 | chat loss 4.1925 | lr 1.13e-03 | 13.6s/step | eta 95m | rss 5.39 GB
+step  1090/1500 | chat loss 3.3289 | lr 1.09e-03 | 13.3s/step | eta 91m | rss 5.40 GB
+step  1100/1500 | chat loss 3.5208 | lr 1.05e-03 | 13.2s/step | eta 88m | rss 5.41 GB
+  validation loss: 5.0057
+  saved checkpoint at step 1100 (rss 5.39 GB)
+step  1110/1500 | chat loss 4.2020 | lr 1.01e-03 | 13.5s/step | eta 88m | rss 5.40 GB
+step  1120/1500 | chat loss 4.4049 | lr 9.70e-04 | 13.5s/step | eta 86m | rss 5.40 GB
+  saved checkpoint at step 1125 (rss 5.20 GB)
+step  1130/1500 | chat loss 0.0048 | lr 9.29e-04 | 13.4s/step | eta 83m | rss 5.40 GB
+step  1140/1500 | chat loss 3.1763 | lr 8.89e-04 | 13.6s/step | eta 81m | rss 5.40 GB
+step  1150/1500 | chat loss 5.4016 | lr 8.49e-04 | 13.7s/step | eta 80m | rss 5.43 GB
+  validation loss: 5.3733
+  saved checkpoint at step 1150 (rss 5.38 GB)
+step  1160/1500 | chat loss 5.2901 | lr 8.09e-04 | 13.7s/step | eta 78m | rss 5.40 GB
+step  1170/1500 | chat loss 4.6154 | lr 7.69e-04 | 13.7s/step | eta 75m | rss 5.40 GB
+  saved checkpoint at step 1175 (rss 5.35 GB)
+step  1180/1500 | chat loss 4.3542 | lr 7.30e-04 | 13.8s/step | eta 74m | rss 5.39 GB
+step  1190/1500 | chat loss 4.6394 | lr 6.91e-04 | 13.8s/step | eta 71m | rss 5.39 GB
+step  1200/1500 | chat loss 6.1777 | lr 6.53e-04 | 13.6s/step | eta 68m | rss 5.39 GB
+  validation loss: 5.1138
+  saved checkpoint at step 1200 (rss 5.38 GB)
+step  1210/1500 | chat loss 2.9321 | lr 6.15e-04 | 13.7s/step | eta 66m | rss 5.39 GB
+step  1220/1500 | chat loss 1.8202 | lr 5.78e-04 | 13.8s/step | eta 64m | rss 5.41 GB
+  saved checkpoint at step 1225 (rss 5.38 GB)
+step  1230/1500 | chat loss 1.6288 | lr 5.42e-04 | 13.8s/step | eta 62m | rss 5.37 GB
+step  1240/1500 | chat loss 5.4859 | lr 5.06e-04 | 13.8s/step | eta 60m | rss 5.40 GB
+step  1250/1500 | chat loss 4.6973 | lr 4.71e-04 | 13.7s/step | eta 57m | rss 5.38 GB
+  validation loss: 5.5955
+  saved checkpoint at step 1250 (rss 5.36 GB)
+step  1260/1500 | chat loss 2.0199 | lr 4.37e-04 | 13.7s/step | eta 55m | rss 5.40 GB
+step  1270/1500 | chat loss 6.1001 | lr 4.04e-04 | 13.8s/step | eta 53m | rss 5.39 GB
+  saved checkpoint at step 1275 (rss 5.36 GB)
+step  1280/1500 | chat loss 6.3661 | lr 3.72e-04 | 13.8s/step | eta 51m | rss 5.39 GB
+step  1290/1500 | chat loss 6.3365 | lr 3.41e-04 | 13.8s/step | eta 48m | rss 5.42 GB
+step  1300/1500 | chat loss 6.8481 | lr 3.11e-04 | 13.7s/step | eta 46m | rss 5.42 GB
+  validation loss: 6.4116
+  saved checkpoint at step 1300 (rss 5.36 GB)
+step  1310/1500 | chat loss 5.2121 | lr 2.82e-04 | 13.7s/step | eta 43m | rss 5.39 GB
+step  1320/1500 | chat loss 1.1977 | lr 2.55e-04 | 13.5s/step | eta 40m | rss 5.41 GB
+  saved checkpoint at step 1325 (rss 3.87 GB)
+step  1330/1500 | chat loss 3.0616 | lr 2.28e-04 | 13.5s/step | eta 38m | rss 5.37 GB
+step  1340/1500 | chat loss 0.0026 | lr 2.03e-04 | 13.7s/step | eta 37m | rss 5.41 GB
+step  1350/1500 | chat loss 1.4156 | lr 2.00e-04 | 13.6s/step | eta 34m | rss 5.39 GB
+  validation loss: 5.0329
+  saved checkpoint at step 1350 (rss 4.30 GB)
+step  1360/1500 | chat loss 5.8702 | lr 2.00e-04 | 13.6s/step | eta 32m | rss 5.42 GB
+step  1370/1500 | chat loss 4.2151 | lr 2.00e-04 | 13.7s/step | eta 30m | rss 5.39 GB
+  saved checkpoint at step 1375 (rss 4.92 GB)
+step  1380/1500 | chat loss 4.7295 | lr 2.00e-04 | 13.7s/step | eta 27m | rss 5.40 GB
+step  1390/1500 | chat loss 4.3331 | lr 2.00e-04 | 13.6s/step | eta 25m | rss 5.39 GB
+step  1400/1500 | chat loss 6.5478 | lr 2.00e-04 | 13.5s/step | eta 23m | rss 5.40 GB
+  validation loss: 2.4729
+  saved checkpoint at step 1400 (rss 5.17 GB)
+step  1410/1500 | chat loss 5.0490 | lr 2.00e-04 | 13.4s/step | eta 20m | rss 5.39 GB
+step  1420/1500 | chat loss 5.2417 | lr 2.00e-04 | 13.6s/step | eta 18m | rss 5.42 GB
+  saved checkpoint at step 1425 (rss 5.11 GB)
+step  1430/1500 | chat loss 3.2199 | lr 2.00e-04 | 13.7s/step | eta 16m | rss 5.37 GB
+step  1440/1500 | chat loss 4.9136 | lr 2.00e-04 | 13.5s/step | eta 13m | rss 5.41 GB
+step  1450/1500 | chat loss 0.0022 | lr 2.00e-04 | 13.3s/step | eta 11m | rss 5.38 GB
+  validation loss: 5.9730
+  saved checkpoint at step 1450 (rss 5.32 GB)
+step  1460/1500 | chat loss 6.8165 | lr 2.00e-04 | 13.5s/step | eta 9m | rss 5.43 GB
+step  1470/1500 | chat loss 5.4930 | lr 2.00e-04 | 13.5s/step | eta 7m | rss 5.41 GB
+  saved checkpoint at step 1475 (rss 5.38 GB)
+step  1480/1500 | chat loss 4.1876 | lr 2.00e-04 | 13.6s/step | eta 5m | rss 5.40 GB
+step  1490/1500 | chat loss 4.4045 | lr 2.00e-04 | 13.7s/step | eta 2m | rss 5.40 GB
+step  1500/1500 | chat loss 6.2726 | lr 2.00e-04 | 13.7s/step | eta 0m | rss 5.40 GB
+  validation loss: 5.1634
+  saved checkpoint at step 1500 (rss 5.37 GB)
+Saved chat-trained model to /home/player6/Model-Az/AE-Assistant/checkpoints/scratch/scratch-1b-chat/final.pt (182.9 min for 775 steps)
+./scratch/train_until_done.sh: line 52: --seq-len: command not found
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+Loaded 1,080,133,632 parameters; start step 1500; rss 1.83 GB; device cpu
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+Loaded 1,080,133,632 parameters; start step 1500; rss 2.05 GB; device cpu
+step  1510/3000 | chat loss 2.7957 | lr 5.00e-04 | 18.3s/step | eta 455m | rss 5.45 GB
+step  1520/3000 | chat loss 1.9054 | lr 5.00e-04 | 16.1s/step | eta 398m | rss 5.39 GB
+  saved checkpoint at step 1525 (rss 4.25 GB)
+step  1530/3000 | chat loss 1.0022 | lr 5.00e-04 | 14.2s/step | eta 348m | rss 5.47 GB
+step  1540/3000 | chat loss 0.4865 | lr 4.99e-04 | 14.6s/step | eta 355m | rss 5.20 GB
+step  1550/3000 | chat loss 2.9621 | lr 4.99e-04 | 14.9s/step | eta 361m | rss 5.41 GB
+  validation loss: 6.0178
+  saved checkpoint at step 1550 (rss 4.90 GB)
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+Loaded 1,080,133,632 parameters; start step 1550; rss 1.54 GB; device cpu
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+Loaded 1,080,133,632 parameters; start step 1550; rss 2.62 GB; device cpu
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+Loaded 1,080,133,632 parameters; start step 1550; rss 2.87 GB; device cpu
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+Loaded 1,080,133,632 parameters; start step 1550; rss 3.01 GB; device cpu
+step  1560/3000 | chat loss 1.0264 | lr 5.00e-04 | 50.0s/step | eta 1199m | rss 4.45 GB
+step  1570/3000 | chat loss 0.7469 | lr 5.00e-04 | 42.3s/step | eta 1008m | rss 4.15 GB
+  saved checkpoint at step 1575 (rss 4.08 GB)
+step  1580/3000 | chat loss 0.8281 | lr 4.99e-04 | 28.2s/step | eta 668m | rss 4.12 GB
+step  1590/3000 | chat loss 0.2149 | lr 4.99e-04 | 21.7s/step | eta 510m | rss 4.13 GB
+step  1600/3000 | chat loss 0.8111 | lr 4.99e-04 | 21.4s/step | eta 500m | rss 4.13 GB
+  validation loss: 6.0720
+  saved checkpoint at step 1600 (rss 4.13 GB)
+step  1610/3000 | chat loss 1.2411 | lr 4.98e-04 | 21.2s/step | eta 491m | rss 4.13 GB
+step  1620/3000 | chat loss 0.5670 | lr 4.97e-04 | 21.1s/step | eta 486m | rss 4.13 GB
+  saved checkpoint at step 1625 (rss 4.13 GB)
+step  1630/3000 | chat loss 0.9976 | lr 4.96e-04 | 21.2s/step | eta 484m | rss 4.13 GB
+step  1640/3000 | chat loss 0.0010 | lr 4.95e-04 | 21.4s/step | eta 485m | rss 4.13 GB
+step  1650/3000 | chat loss 2.6019 | lr 4.94e-04 | 21.4s/step | eta 483m | rss 4.13 GB
+  validation loss: 4.9036
+  saved checkpoint at step 1650 (rss 4.12 GB)
+step  1660/3000 | chat loss 1.0342 | lr 4.93e-04 | 21.3s/step | eta 476m | rss 4.12 GB
+step  1670/3000 | chat loss 0.9241 | lr 4.92e-04 | 21.2s/step | eta 470m | rss 4.12 GB
+  saved checkpoint at step 1675 (rss 4.12 GB)
+step  1680/3000 | chat loss 1.5474 | lr 4.90e-04 | 21.2s/step | eta 467m | rss 4.12 GB
+step  1690/3000 | chat loss 0.8079 | lr 4.89e-04 | 21.2s/step | eta 463m | rss 4.12 GB
+step  1700/3000 | chat loss 0.3046 | lr 4.87e-04 | 21.3s/step | eta 461m | rss 4.12 GB
+  validation loss: 5.9074
+  saved checkpoint at step 1700 (rss 4.12 GB)
+step  1710/3000 | chat loss 0.8522 | lr 4.85e-04 | 21.4s/step | eta 460m | rss 4.12 GB
+step  1720/3000 | chat loss 0.4924 | lr 4.83e-04 | 21.4s/step | eta 456m | rss 4.12 GB
+  saved checkpoint at step 1725 (rss 4.12 GB)
+step  1730/3000 | chat loss 0.5076 | lr 4.81e-04 | 21.3s/step | eta 452m | rss 4.12 GB
+step  1740/3000 | chat loss 0.9585 | lr 4.79e-04 | 21.4s/step | eta 449m | rss 4.12 GB
+step  1750/3000 | chat loss 3.2692 | lr 4.77e-04 | 21.3s/step | eta 444m | rss 4.12 GB
+  validation loss: 2.8990
+  saved checkpoint at step 1750 (rss 4.12 GB)
+step  1760/3000 | chat loss 0.5981 | lr 4.75e-04 | 21.1s/step | eta 436m | rss 4.12 GB
+step  1770/3000 | chat loss 0.8382 | lr 4.72e-04 | 21.1s/step | eta 433m | rss 4.12 GB
+  saved checkpoint at step 1775 (rss 4.12 GB)
+step  1780/3000 | chat loss 1.5181 | lr 4.70e-04 | 21.2s/step | eta 431m | rss 4.12 GB
+step  1790/3000 | chat loss 0.3842 | lr 4.67e-04 | 21.3s/step | eta 429m | rss 4.12 GB
+step  1800/3000 | chat loss 0.6744 | lr 4.64e-04 | 21.3s/step | eta 426m | rss 4.12 GB
+  validation loss: 5.2997
+  saved checkpoint at step 1800 (rss 4.12 GB)
+step  1810/3000 | chat loss 1.2291 | lr 4.61e-04 | 21.3s/step | eta 421m | rss 4.12 GB
+step  1820/3000 | chat loss 1.4126 | lr 4.58e-04 | 21.2s/step | eta 417m | rss 4.13 GB
+  saved checkpoint at step 1825 (rss 4.12 GB)
+step  1830/3000 | chat loss 1.1107 | lr 4.55e-04 | 21.2s/step | eta 413m | rss 4.12 GB
+step  1840/3000 | chat loss 0.7507 | lr 4.52e-04 | 21.2s/step | eta 411m | rss 4.12 GB
+step  1850/3000 | chat loss 2.3465 | lr 4.49e-04 | 21.3s/step | eta 408m | rss 4.13 GB
+  validation loss: 5.5734
+  saved checkpoint at step 1850 (rss 4.13 GB)
+step  1860/3000 | chat loss 0.7859 | lr 4.46e-04 | 21.3s/step | eta 405m | rss 4.12 GB
+step  1870/3000 | chat loss 3.1502 | lr 4.42e-04 | 21.2s/step | eta 400m | rss 4.13 GB
+  saved checkpoint at step 1875 (rss 4.13 GB)
+step  1880/3000 | chat loss 0.6499 | lr 4.39e-04 | 21.2s/step | eta 396m | rss 4.13 GB
+step  1890/3000 | chat loss 1.7997 | lr 4.35e-04 | 21.3s/step | eta 393m | rss 4.13 GB
+step  1900/3000 | chat loss 1.0084 | lr 4.31e-04 | 21.3s/step | eta 390m | rss 4.13 GB
+  validation loss: 5.1703
+  saved checkpoint at step 1900 (rss 4.13 GB)
+step  1910/3000 | chat loss 1.2301 | lr 4.28e-04 | 21.3s/step | eta 386m | rss 4.13 GB
+step  1920/3000 | chat loss 1.8188 | lr 4.24e-04 | 21.2s/step | eta 382m | rss 4.13 GB
+  saved checkpoint at step 1925 (rss 4.13 GB)
+step  1930/3000 | chat loss 0.6499 | lr 4.20e-04 | 21.1s/step | eta 377m | rss 4.13 GB
+step  1940/3000 | chat loss 0.5745 | lr 4.16e-04 | 21.2s/step | eta 375m | rss 4.13 GB
+step  1950/3000 | chat loss 1.6735 | lr 4.12e-04 | 22.0s/step | eta 384m | rss 4.11 GB
+  validation loss: 6.3431
+  saved checkpoint at step 1950 (rss 4.11 GB)
+  chat_sft_greet.jsonl: 971 assistant-turn examples
+  greet_fix.jsonl: 1,550 assistant-turn examples
+  chat_sft.jsonl: 917 assistant-turn examples
+  chat_polish.jsonl: 4,357 assistant-turn examples
+  smoltalk_everyday.jsonl: 8,630 assistant-turn examples
+  conversation_mix.jsonl: 35,945 assistant-turn examples
+Total: 52,306 training / 64 validation examples
+Loaded 1,080,133,632 parameters; start step 1950; rss 4.21 GB; device cpu
+step  1960/3000 | chat loss 0.7058 | lr 5.00e-04 | 56.6s/step | eta 982m | rss 4.11 GB
+step  1970/3000 | chat loss 0.5799 | lr 5.00e-04 | 51.9s/step | eta 891m | rss 4.11 GB
+  saved checkpoint at step 1975 (rss 4.10 GB)
+step  1980/3000 | chat loss 0.6819 | lr 4.99e-04 | 46.8s/step | eta 796m | rss 4.13 GB
+step  1990/3000 | chat loss 0.1307 | lr 4.98e-04 | 46.4s/step | eta 781m | rss 4.13 GB
+step  2000/3000 | chat loss 0.4104 | lr 4.97e-04 | 46.2s/step | eta 770m | rss 4.13 GB
+  validation loss: 6.1964
+  saved checkpoint at step 2000 (rss 4.13 GB)
+step  2010/3000 | chat loss 1.1521 | lr 4.96e-04 | 46.3s/step | eta 763m | rss 4.13 GB
+step  2020/3000 | chat loss 0.2227 | lr 4.95e-04 | 46.5s/step | eta 760m | rss 4.13 GB
+  saved checkpoint at step 2025 (rss 4.13 GB)
+step  2030/3000 | chat loss 0.7701 | lr 4.93e-04 | 46.4s/step | eta 751m | rss 4.13 GB
+step  2040/3000 | chat loss 0.0003 | lr 4.91e-04 | 46.2s/step | eta 740m | rss 4.13 GB
+step  2050/3000 | chat loss 0.7761 | lr 4.89e-04 | 46.4s/step | eta 734m | rss 4.13 GB
+  validation loss: 4.9150
+  saved checkpoint at step 2050 (rss 4.13 GB)
+step  2060/3000 | chat loss 0.6263 | lr 4.87e-04 | 46.8s/step | eta 733m | rss 4.13 GB
+step  2070/3000 | chat loss 0.5528 | lr 4.84e-04 | 46.9s/step | eta 727m | rss 4.13 GB
+  saved checkpoint at step 2075 (rss 4.13 GB)
+step  2080/3000 | chat loss 1.1613 | lr 4.81e-04 | 46.7s/step | eta 716m | rss 4.13 GB
+step  2090/3000 | chat loss 0.4426 | lr 4.78e-04 | 50.0s/step | eta 759m | rss 4.11 GB
+step  2100/3000 | chat loss 0.2586 | lr 4.75e-04 | 59.2s/step | eta 887m | rss 4.11 GB
+  validation loss: 6.1480
+  saved checkpoint at step 2100 (rss 4.08 GB)
+step  2110/3000 | chat loss 0.4397 | lr 4.72e-04 | 52.1s/step | eta 773m | rss 4.12 GB
+step  2120/3000 | chat loss 0.5153 | lr 4.68e-04 | 30.2s/step | eta 443m | rss 4.13 GB
+  saved checkpoint at step 2125 (rss 4.13 GB)
+step  2130/3000 | chat loss 0.3955 | lr 4.65e-04 | 21.0s/step | eta 305m | rss 4.13 GB
+step  2140/3000 | chat loss 0.6538 | lr 4.61e-04 | 21.3s/step | eta 306m | rss 4.13 GB
+step  2150/3000 | chat loss 1.4618 | lr 4.57e-04 | 21.6s/step | eta 306m | rss 4.13 GB
+  validation loss: 2.9529
+  saved checkpoint at step 2150 (rss 4.13 GB)
+step  2160/3000 | chat loss 0.3121 | lr 4.52e-04 | 21.5s/step | eta 301m | rss 4.13 GB
+step  2170/3000 | chat loss 0.4199 | lr 4.48e-04 | 21.5s/step | eta 297m | rss 4.13 GB
+  saved checkpoint at step 2175 (rss 4.13 GB)
+step  2180/3000 | chat loss 0.9910 | lr 4.43e-04 | 21.5s/step | eta 294m | rss 4.13 GB
+step  2190/3000 | chat loss 0.2777 | lr 4.38e-04 | 21.5s/step | eta 290m | rss 4.13 GB
+step  2200/3000 | chat loss 0.3104 | lr 4.33e-04 | 21.5s/step | eta 286m | rss 4.12 GB
+  validation loss: 5.5421
+  saved checkpoint at step 2200 (rss 4.11 GB)
+step  2210/3000 | chat loss 0.5685 | lr 4.28e-04 | 21.5s/step | eta 283m | rss 4.12 GB
+step  2220/3000 | chat loss 0.3508 | lr 4.23e-04 | 21.5s/step | eta 280m | rss 4.12 GB
+  saved checkpoint at step 2225 (rss 4.12 GB)
+step  2230/3000 | chat loss 0.4001 | lr 4.17e-04 | 21.5s/step | eta 276m | rss 4.12 GB
+step  2240/3000 | chat loss 0.2313 | lr 4.12e-04 | 21.3s/step | eta 270m | rss 4.12 GB
+step  2250/3000 | chat loss 1.0132 | lr 4.06e-04 | 21.3s/step | eta 267m | rss 4.12 GB
+  validation loss: 5.7475
+  saved checkpoint at step 2250 (rss 4.12 GB)
+step  2260/3000 | chat loss 0.6183 | lr 4.00e-04 | 21.3s/step | eta 263m | rss 4.12 GB
+step  2270/3000 | chat loss 1.3240 | lr 3.94e-04 | 21.3s/step | eta 259m | rss 4.12 GB
+  saved checkpoint at step 2275 (rss 4.12 GB)
+step  2280/3000 | chat loss 0.1967 | lr 3.88e-04 | 21.3s/step | eta 256m | rss 4.12 GB
+step  2290/3000 | chat loss 0.9093 | lr 3.81e-04 | 21.3s/step | eta 252m | rss 4.12 GB
+step  2300/3000 | chat loss 0.5694 | lr 3.75e-04 | 21.3s/step | eta 249m | rss 4.12 GB
+  validation loss: 5.5363
+  saved checkpoint at step 2300 (rss 4.12 GB)
+step  2310/3000 | chat loss 0.6963 | lr 3.68e-04 | 21.3s/step | eta 245m | rss 4.12 GB
+step  2320/3000 | chat loss 0.7889 | lr 3.62e-04 | 21.3s/step | eta 242m | rss 4.12 GB
+  saved checkpoint at step 2325 (rss 4.12 GB)
+step  2330/3000 | chat loss 0.3442 | lr 3.55e-04 | 21.3s/step | eta 238m | rss 4.12 GB
+step  2340/3000 | chat loss 0.3574 | lr 3.48e-04 | 21.3s/step | eta 234m | rss 4.12 GB
+step  2350/3000 | chat loss 1.0680 | lr 3.41e-04 | 21.2s/step | eta 230m | rss 4.12 GB
+  validation loss: 6.3873
+  saved checkpoint at step 2350 (rss 4.12 GB)
+step  2360/3000 | chat loss 0.3455 | lr 3.34e-04 | 21.2s/step | eta 226m | rss 4.12 GB
+step  2370/3000 | chat loss 1.5265 | lr 3.27e-04 | 21.3s/step | eta 224m | rss 4.12 GB
+  saved checkpoint at step 2375 (rss 4.12 GB)
+step  2380/3000 | chat loss 0.8217 | lr 3.20e-04 | 21.3s/step | eta 220m | rss 4.12 GB
+step  2390/3000 | chat loss 1.5908 | lr 3.13e-04 | 21.2s/step | eta 216m | rss 4.12 GB
+step  2400/3000 | chat loss 2.0201 | lr 3.06e-04 | 21.3s/step | eta 213m | rss 4.12 GB
+  validation loss: 4.3271
+  saved checkpoint at step 2400 (rss 4.12 GB)
+step  2410/3000 | chat loss 1.9420 | lr 2.98e-04 | 21.3s/step | eta 210m | rss 4.12 GB
+step  2420/3000 | chat loss 2.7082 | lr 2.91e-04 | 21.4s/step | eta 206m | rss 4.12 GB
+  saved checkpoint at step 2425 (rss 4.12 GB)
+step  2430/3000 | chat loss 1.6339 | lr 2.84e-04 | 21.3s/step | eta 202m | rss 4.12 GB
+step  2440/3000 | chat loss 0.6951 | lr 2.76e-04 | 21.3s/step | eta 199m | rss 4.12 GB
+step  2450/3000 | chat loss 3.3321 | lr 2.69e-04 | 21.3s/step | eta 195m | rss 4.12 GB
+  validation loss: 4.5572
+  saved checkpoint at step 2450 (rss 4.12 GB)
+step  2460/3000 | chat loss 2.2944 | lr 2.61e-04 | 21.3s/step | eta 191m | rss 4.12 GB
+step  2470/3000 | chat loss 2.2776 | lr 2.54e-04 | 21.3s/step | eta 188m | rss 4.12 GB
+  saved checkpoint at step 2475 (rss 4.12 GB)
+step  2480/3000 | chat loss 2.5207 | lr 2.46e-04 | 21.3s/step | eta 185m | rss 4.12 GB
+step  2490/3000 | chat loss 3.6882 | lr 2.39e-04 | 21.3s/step | eta 181m | rss 4.12 GB
+step  2500/3000 | chat loss 1.6222 | lr 2.31e-04 | 21.3s/step | eta 178m | rss 4.12 GB
+  validation loss: 5.8803
+  saved checkpoint at step 2500 (rss 4.12 GB)
+step  2510/3000 | chat loss 1.1015 | lr 2.24e-04 | 21.3s/step | eta 174m | rss 4.12 GB
+step  2520/3000 | chat loss 1.4645 | lr 2.16e-04 | 21.3s/step | eta 170m | rss 4.12 GB
+  saved checkpoint at step 2525 (rss 4.11 GB)
+step  2530/3000 | chat loss 1.7251 | lr 2.09e-04 | 21.3s/step | eta 167m | rss 4.12 GB
+step  2540/3000 | chat loss 2.4845 | lr 2.02e-04 | 21.4s/step | eta 164m | rss 4.12 GB
+step  2550/3000 | chat loss 5.3339 | lr 1.94e-04 | 21.3s/step | eta 160m | rss 4.12 GB
+  validation loss: 5.9890
+  saved checkpoint at step 2550 (rss 4.12 GB)
+step  2560/3000 | chat loss 3.0101 | lr 1.87e-04 | 21.4s/step | eta 157m | rss 4.12 GB
+step  2570/3000 | chat loss 4.1703 | lr 1.80e-04 | 21.3s/step | eta 153m | rss 4.12 GB
+  saved checkpoint at step 2575 (rss 4.12 GB)
+step  2580/3000 | chat loss 4.5505 | lr 1.73e-04 | 21.3s/step | eta 149m | rss 4.12 GB
+step  2590/3000 | chat loss 5.3306 | lr 1.66e-04 | 21.4s/step | eta 146m | rss 4.12 GB
+step  2600/3000 | chat loss 2.4129 | lr 1.59e-04 | 21.4s/step | eta 143m | rss 4.12 GB
+  validation loss: 5.8783
+  saved checkpoint at step 2600 (rss 4.11 GB)
+step  2610/3000 | chat loss 1.8341 | lr 1.52e-04 | 21.4s/step | eta 139m | rss 4.12 GB
+step  2620/3000 | chat loss 3.2654 | lr 1.45e-04 | 21.3s/step | eta 135m | rss 4.12 GB
+  saved checkpoint at step 2625 (rss 4.13 GB)
+step  2630/3000 | chat loss 2.8717 | lr 1.38e-04 | 21.3s/step | eta 131m | rss 4.13 GB
+step  2640/3000 | chat loss 1.0617 | lr 1.32e-04 | 21.3s/step | eta 128m | rss 4.13 GB
+step  2650/3000 | chat loss 4.8110 | lr 1.25e-04 | 21.3s/step | eta 124m | rss 4.13 GB
+  validation loss: 4.1238
+  saved checkpoint at step 2650 (rss 4.12 GB)
+step  2660/3000 | chat loss 0.8006 | lr 1.19e-04 | 21.4s/step | eta 121m | rss 4.12 GB
+step  2670/3000 | chat loss 4.9480 | lr 1.12e-04 | 21.3s/step | eta 117m | rss 4.12 GB
+  saved checkpoint at step 2675 (rss 4.12 GB)
+step  2680/3000 | chat loss 3.7238 | lr 1.06e-04 | 21.3s/step | eta 114m | rss 4.12 GB
+step  2690/3000 | chat loss 1.9940 | lr 1.00e-04 | 21.3s/step | eta 110m | rss 4.12 GB
+step  2700/3000 | chat loss 1.1895 | lr 9.41e-05 | 21.3s/step | eta 106m | rss 4.12 GB
+  validation loss: 6.5840
+  saved checkpoint at step 2700 (rss 4.12 GB)
+step  2710/3000 | chat loss 3.4541 | lr 8.84e-05 | 21.3s/step | eta 103m | rss 4.12 GB
+step  2720/3000 | chat loss 3.7423 | lr 8.27e-05 | 21.3s/step | eta 100m | rss 4.12 GB
+  saved checkpoint at step 2725 (rss 4.12 GB)
+step  2730/3000 | chat loss 4.5973 | lr 7.72e-05 | 21.3s/step | eta 96m | rss 4.12 GB
+step  2740/3000 | chat loss 7.1296 | lr 7.19e-05 | 21.2s/step | eta 92m | rss 4.12 GB
+step  2750/3000 | chat loss 7.3590 | lr 6.67e-05 | 21.2s/step | eta 88m | rss 4.12 GB
+  validation loss: 5.7773
+  saved checkpoint at step 2750 (rss 4.12 GB)
+step  2760/3000 | chat loss 3.5178 | lr 6.17e-05 | 21.4s/step | eta 85m | rss 4.12 GB
+step  2770/3000 | chat loss 5.6616 | lr 5.69e-05 | 21.4s/step | eta 82m | rss 4.12 GB
+  saved checkpoint at step 2775 (rss 4.12 GB)
+step  2780/3000 | chat loss 5.1385 | lr 5.22e-05 | 21.3s/step | eta 78m | rss 4.12 GB
+step  2790/3000 | chat loss 7.2937 | lr 5.00e-05 | 21.3s/step | eta 75m | rss 4.12 GB
+step  2800/3000 | chat loss 0.3763 | lr 5.00e-05 | 21.3s/step | eta 71m | rss 4.12 GB
+  validation loss: 5.4705
+  saved checkpoint at step 2800 (rss 4.12 GB)
+step  2810/3000 | chat loss 6.1029 | lr 5.00e-05 | 21.4s/step | eta 68m | rss 4.12 GB
+step  2820/3000 | chat loss 1.4016 | lr 5.00e-05 | 21.4s/step | eta 64m | rss 4.12 GB
+  saved checkpoint at step 2825 (rss 4.12 GB)
+step  2830/3000 | chat loss 3.6544 | lr 5.00e-05 | 21.3s/step | eta 60m | rss 4.12 GB
+step  2840/3000 | chat loss 6.0568 | lr 5.00e-05 | 21.3s/step | eta 57m | rss 4.12 GB
+step  2850/3000 | chat loss 6.5121 | lr 5.00e-05 | 21.3s/step | eta 53m | rss 4.12 GB
+  validation loss: 4.6398
+  saved checkpoint at step 2850 (rss 4.12 GB)
+step  2860/3000 | chat loss 2.7276 | lr 5.00e-05 | 21.4s/step | eta 50m | rss 4.12 GB
+step  2870/3000 | chat loss 7.6427 | lr 5.00e-05 | 21.3s/step | eta 46m | rss 4.12 GB
+  saved checkpoint at step 2875 (rss 4.12 GB)
+step  2880/3000 | chat loss 2.7924 | lr 5.00e-05 | 21.3s/step | eta 43m | rss 4.12 GB
+step  2890/3000 | chat loss 0.4193 | lr 5.00e-05 | 21.3s/step | eta 39m | rss 4.12 GB
+step  2900/3000 | chat loss 5.3260 | lr 5.00e-05 | 21.2s/step | eta 35m | rss 4.12 GB
+  validation loss: 4.5697
+  saved checkpoint at step 2900 (rss 4.12 GB)
+step  2910/3000 | chat loss 0.2082 | lr 5.00e-05 | 21.3s/step | eta 32m | rss 4.12 GB
+step  2920/3000 | chat loss 7.4947 | lr 5.00e-05 | 21.3s/step | eta 28m | rss 4.12 GB
+  saved checkpoint at step 2925 (rss 4.12 GB)
+step  2930/3000 | chat loss 4.5890 | lr 5.00e-05 | 21.3s/step | eta 25m | rss 4.12 GB
+step  2940/3000 | chat loss 0.4994 | lr 5.00e-05 | 21.3s/step | eta 21m | rss 4.12 GB
+step  2950/3000 | chat loss 5.6088 | lr 5.00e-05 | 21.3s/step | eta 18m | rss 4.12 GB
+  validation loss: 3.5374
+  saved checkpoint at step 2950 (rss 4.12 GB)
+step  2960/3000 | chat loss 5.3436 | lr 5.00e-05 | 21.4s/step | eta 14m | rss 4.12 GB
+step  2970/3000 | chat loss 5.5564 | lr 5.00e-05 | 21.3s/step | eta 11m | rss 4.12 GB
+  saved checkpoint at step 2975 (rss 4.12 GB)
+step  2980/3000 | chat loss 6.2798 | lr 5.00e-05 | 21.3s/step | eta 7m | rss 4.12 GB
+step  2990/3000 | chat loss 3.5395 | lr 5.00e-05 | 21.3s/step | eta 4m | rss 4.12 GB
+step  3000/3000 | chat loss 5.5633 | lr 5.00e-05 | 21.3s/step | eta 0m | rss 4.12 GB
+  validation loss: 2.5678
+  saved checkpoint at step 3000 (rss 4.12 GB)
+Saved chat-trained model to /home/player6/Model-Az/AE-Assistant/checkpoints/scratch/scratch-1b-chat/final.pt (455.2 min for 1050 steps)

@@ -1,0 +1,16 @@
+Streaming fineweb-edu (HuggingFaceFW/fineweb-edu/sample-10BT) ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  fineweb-edu: 5,000 docs, 18,190,330 chars, 11s elapsed
+  fineweb-edu done: 8,313 docs, 30,001,666 chars (213 skipped, 0 duplicates)
+Streaming wikitext (Salesforce/wikitext/wikitext-103-raw-v1) ...
+  wikitext: 5,000 docs, 3,146,995 chars, 17s elapsed
+  wikitext: 10,000 docs, 6,352,274 chars, 18s elapsed
+  wikitext: 15,000 docs, 9,496,470 chars, 19s elapsed
+  wikitext: 20,000 docs, 12,680,000 chars, 19s elapsed
+  wikitext: 25,000 docs, 15,660,816 chars, 20s elapsed
+  wikitext: 30,000 docs, 18,774,161 chars, 21s elapsed
+  wikitext: 35,000 docs, 21,799,014 chars, 22s elapsed
+  wikitext: 40,000 docs, 25,049,154 chars, 22s elapsed
+  wikitext: 45,000 docs, 28,251,445 chars, 23s elapsed
+  wikitext done: 47,744 docs, 30,000,353 chars (56552 skipped, 115 duplicates)
+Wrote 55,683 train docs (58,500,862 chars) and 374 validation docs (1,501,157 chars) in 0.4 min -> /home/player6/model/data/pretrain-all

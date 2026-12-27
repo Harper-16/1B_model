@@ -1,0 +1,489 @@
+[youtube] 25 matching shards, budget 6,000,000,000 chars
+  downloading 00000_youtube_commons.jsonl.gz ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  downloaded 00000_youtube_commons.jsonl.gz (320.8 MB in 0.2s)
+[youtube] 5,000 chunks | 0.06 GB train | 14.9 MB/s | eta 7 min
+[youtube] 10,000 chunks | 0.11 GB train | 16.4 MB/s | eta 6 min
+[youtube] 20,000 chunks | 0.23 GB train | 18.4 MB/s | eta 5 min
+[youtube] 35,000 chunks | 0.41 GB train | 20.0 MB/s | eta 5 min
+[youtube] 40,000 chunks | 0.47 GB train | 20.6 MB/s | eta 4 min
+[youtube] 45,000 chunks | 0.53 GB train | 20.9 MB/s | eta 4 min
+[youtube] 50,000 chunks | 0.59 GB train | 21.3 MB/s | eta 4 min
+[youtube] 55,000 chunks | 0.64 GB train | 21.5 MB/s | eta 4 min
+[youtube] 65,000 chunks | 0.76 GB train | 21.7 MB/s | eta 4 min
+[youtube] 70,000 chunks | 0.82 GB train | 22.0 MB/s | eta 4 min
+  downloading 00001_youtube_commons.jsonl.gz ...
+  downloaded 00001_youtube_commons.jsonl.gz (319.9 MB in 10.2s)
+[youtube] 75,000 chunks | 0.88 GB train | 17.6 MB/s | eta 5 min
+[youtube] 85,000 chunks | 1.00 GB train | 18.3 MB/s | eta 5 min
+[youtube] 90,000 chunks | 1.05 GB train | 18.5 MB/s | eta 4 min
+[youtube] 95,000 chunks | 1.11 GB train | 18.7 MB/s | eta 4 min
+[youtube] 100,000 chunks | 1.17 GB train | 18.9 MB/s | eta 4 min
+[youtube] 115,000 chunks | 1.34 GB train | 19.5 MB/s | eta 4 min
+[youtube] 125,000 chunks | 1.46 GB train | 19.9 MB/s | eta 4 min
+  downloading 00002_youtube_commons.jsonl.gz ...
+  downloaded 00002_youtube_commons.jsonl.gz (321.9 MB in 8.7s)
+[youtube] 145,000 chunks | 1.69 GB train | 18.5 MB/s | eta 4 min
+[youtube] 160,000 chunks | 1.87 GB train | 18.6 MB/s | eta 4 min
+[youtube] 170,000 chunks | 1.99 GB train | 18.8 MB/s | eta 4 min
+[youtube] 175,000 chunks | 2.05 GB train | 18.9 MB/s | eta 3 min
+[youtube] 195,000 chunks | 2.28 GB train | 19.0 MB/s | eta 3 min
+[youtube] 205,000 chunks | 2.40 GB train | 18.9 MB/s | eta 3 min
+[youtube] 210,000 chunks | 2.46 GB train | 19.0 MB/s | eta 3 min
+  downloading 00003_youtube_commons.jsonl.gz ...
+  downloaded 00003_youtube_commons.jsonl.gz (323.2 MB in 7.1s)
+[youtube] 215,000 chunks | 2.52 GB train | 18.1 MB/s | eta 3 min
+[youtube] 220,000 chunks | 2.58 GB train | 18.2 MB/s | eta 3 min
+[youtube] 225,000 chunks | 2.63 GB train | 18.3 MB/s | eta 3 min
+[youtube] 230,000 chunks | 2.69 GB train | 18.4 MB/s | eta 3 min
+[youtube] 235,000 chunks | 2.75 GB train | 18.4 MB/s | eta 3 min
+[youtube] 245,000 chunks | 2.87 GB train | 18.5 MB/s | eta 3 min
+[youtube] 250,000 chunks | 2.92 GB train | 18.6 MB/s | eta 3 min
+[youtube] 255,000 chunks | 2.98 GB train | 18.7 MB/s | eta 3 min
+[youtube] 265,000 chunks | 3.10 GB train | 18.8 MB/s | eta 3 min
+[youtube] 270,000 chunks | 3.16 GB train | 18.9 MB/s | eta 3 min
+[youtube] 280,000 chunks | 3.27 GB train | 19.1 MB/s | eta 2 min
+  downloading 00004_youtube_commons.jsonl.gz ...
+  downloaded 00004_youtube_commons.jsonl.gz (322.7 MB in 11.4s)
+[youtube] 285,000 chunks | 3.33 GB train | 17.9 MB/s | eta 2 min
+[youtube] 300,000 chunks | 3.51 GB train | 18.2 MB/s | eta 2 min
+[youtube] 305,000 chunks | 3.57 GB train | 18.2 MB/s | eta 2 min
+[youtube] 310,000 chunks | 3.63 GB train | 18.3 MB/s | eta 2 min
+[youtube] 320,000 chunks | 3.74 GB train | 18.4 MB/s | eta 2 min
+[youtube] 325,000 chunks | 3.80 GB train | 18.5 MB/s | eta 2 min
+[youtube] 330,000 chunks | 3.86 GB train | 18.6 MB/s | eta 2 min
+[youtube] 335,000 chunks | 3.92 GB train | 18.6 MB/s | eta 2 min
+[youtube] 340,000 chunks | 3.98 GB train | 18.7 MB/s | eta 2 min
+[youtube] 350,000 chunks | 4.09 GB train | 18.8 MB/s | eta 2 min
+[youtube] 355,000 chunks | 4.15 GB train | 18.9 MB/s | eta 2 min
+  downloading 00005_youtube_commons.jsonl.gz ...
+  downloaded 00005_youtube_commons.jsonl.gz (321.4 MB in 7.3s)
+[youtube] 375,000 chunks | 4.39 GB train | 18.6 MB/s | eta 1 min
+[youtube] 380,000 chunks | 4.45 GB train | 18.6 MB/s | eta 1 min
+[youtube] 385,000 chunks | 4.50 GB train | 18.7 MB/s | eta 1 min
+[youtube] 385,000 chunks | 4.50 GB train | 18.7 MB/s | eta 1 min
+[youtube] 390,000 chunks | 4.56 GB train | 18.8 MB/s | eta 1 min
+[youtube] 395,000 chunks | 4.62 GB train | 18.8 MB/s | eta 1 min
+[youtube] 405,000 chunks | 4.74 GB train | 18.9 MB/s | eta 1 min
+[youtube] 415,000 chunks | 4.86 GB train | 19.0 MB/s | eta 1 min
+[youtube] 420,000 chunks | 4.91 GB train | 19.0 MB/s | eta 1 min
+[youtube] 425,000 chunks | 4.97 GB train | 19.1 MB/s | eta 1 min
+  downloading 00006_youtube_commons.jsonl.gz ...
+  downloaded 00006_youtube_commons.jsonl.gz (320.2 MB in 7.3s)
+[youtube] 430,000 chunks | 5.03 GB train | 18.6 MB/s | eta 1 min
+[youtube] 435,000 chunks | 5.09 GB train | 18.7 MB/s | eta 1 min
+[youtube] 440,000 chunks | 5.15 GB train | 18.7 MB/s | eta 1 min
+[youtube] 445,000 chunks | 5.21 GB train | 18.8 MB/s | eta 1 min
+[youtube] 450,000 chunks | 5.27 GB train | 18.9 MB/s | eta 1 min
+[youtube] 455,000 chunks | 5.32 GB train | 18.9 MB/s | eta 1 min
+[youtube] 465,000 chunks | 5.44 GB train | 19.0 MB/s | eta 0 min
+  downloading 00007_youtube_commons.jsonl.gz ...
+  downloaded 00007_youtube_commons.jsonl.gz (320.2 MB in 11.9s)
+[youtube] 500,000 chunks | 5.86 GB train | 18.7 MB/s | eta 0 min
+[youtube] 505,000 chunks | 5.91 GB train | 18.7 MB/s | eta 0 min
+[youtube] 510,000 chunks | 5.97 GB train | 18.8 MB/s | eta 0 min
+[youtube] done: 512,004 chunks, 6.00 GB train, 2.9 MB validation
+[wikipedia] 187 matching shards, budget 3,000,000,000 chars
+  downloading 00000_wikipedia.com.jsonl.gz ...
+  downloaded 00000_wikipedia.com.jsonl.gz (165.2 MB in 12.0s)
+[wikipedia] 5,000 chunks | 0.06 GB train | 4.4 MB/s | eta 11 min
+[wikipedia] 10,000 chunks | 0.13 GB train | 7.4 MB/s | eta 6 min
+  downloading 00001_wikipedia.com.jsonl.gz ...
+  downloaded 00001_wikipedia.com.jsonl.gz (171.3 MB in 17.0s)
+[wikipedia] 35,000 chunks | 0.45 GB train | 9.5 MB/s | eta 4 min
+[wikipedia] 40,000 chunks | 0.50 GB train | 10.1 MB/s | eta 4 min
+[wikipedia] 50,000 chunks | 0.61 GB train | 11.2 MB/s | eta 4 min
+[wikipedia] 55,000 chunks | 0.66 GB train | 11.7 MB/s | eta 3 min
+[wikipedia] 60,000 chunks | 0.72 GB train | 12.2 MB/s | eta 3 min
+[wikipedia] 65,000 chunks | 0.77 GB train | 12.6 MB/s | eta 3 min
+[wikipedia] 70,000 chunks | 0.82 GB train | 12.9 MB/s | eta 3 min
+[wikipedia] 75,000 chunks | 0.86 GB train | 13.2 MB/s | eta 3 min
+  downloading 00002_wikipedia.com.jsonl.gz ...
+  downloaded 00002_wikipedia.com.jsonl.gz (134.4 MB in 5.3s)
+[wikipedia] 80,000 chunks | 0.91 GB train | 12.4 MB/s | eta 3 min
+[wikipedia] 85,000 chunks | 0.94 GB train | 12.7 MB/s | eta 3 min
+[wikipedia] 100,000 chunks | 1.04 GB train | 13.2 MB/s | eta 2 min
+[wikipedia] 105,000 chunks | 1.06 GB train | 13.3 MB/s | eta 2 min
+[wikipedia] 110,000 chunks | 1.09 GB train | 13.5 MB/s | eta 2 min
+[wikipedia] 115,000 chunks | 1.12 GB train | 13.6 MB/s | eta 2 min
+[wikipedia] 120,000 chunks | 1.14 GB train | 13.8 MB/s | eta 2 min
+[wikipedia] 125,000 chunks | 1.17 GB train | 13.9 MB/s | eta 2 min
+[wikipedia] 130,000 chunks | 1.22 GB train | 14.1 MB/s | eta 2 min
+[wikipedia] 135,000 chunks | 1.27 GB train | 14.4 MB/s | eta 2 min
+  downloading 00003_wikipedia.com.jsonl.gz ...
+  downloaded 00003_wikipedia.com.jsonl.gz (180.1 MB in 6.4s)
+[wikipedia] 140,000 chunks | 1.32 GB train | 13.6 MB/s | eta 2 min
+[wikipedia] 145,000 chunks | 1.37 GB train | 13.8 MB/s | eta 2 min
+[wikipedia] 160,000 chunks | 1.52 GB train | 14.4 MB/s | eta 2 min
+[wikipedia] 170,000 chunks | 1.61 GB train | 14.7 MB/s | eta 2 min
+[wikipedia] 175,000 chunks | 1.66 GB train | 14.8 MB/s | eta 2 min
+[wikipedia] 180,000 chunks | 1.70 GB train | 15.0 MB/s | eta 1 min
+[wikipedia] 180,000 chunks | 1.70 GB train | 15.0 MB/s | eta 1 min
+[wikipedia] 185,000 chunks | 1.74 GB train | 15.1 MB/s | eta 1 min
+  downloading 00004_wikipedia.com.jsonl.gz ...
+  downloaded 00004_wikipedia.com.jsonl.gz (177.4 MB in 6.9s)
+[wikipedia] 190,000 chunks | 1.79 GB train | 14.4 MB/s | eta 1 min
+[wikipedia] 195,000 chunks | 1.83 GB train | 14.5 MB/s | eta 1 min
+[wikipedia] 205,000 chunks | 1.91 GB train | 14.7 MB/s | eta 1 min
+[wikipedia] 215,000 chunks | 1.98 GB train | 14.8 MB/s | eta 1 min
+[wikipedia] 220,000 chunks | 2.03 GB train | 14.9 MB/s | eta 1 min
+[wikipedia] 230,000 chunks | 2.11 GB train | 15.1 MB/s | eta 1 min
+[wikipedia] 235,000 chunks | 2.16 GB train | 15.2 MB/s | eta 1 min
+[wikipedia] 240,000 chunks | 2.20 GB train | 15.3 MB/s | eta 1 min
+  downloading 00005_wikipedia.com.jsonl.gz ...
+  downloaded 00005_wikipedia.com.jsonl.gz (176.8 MB in 7.3s)
+[wikipedia] 250,000 chunks | 2.28 GB train | 14.8 MB/s | eta 1 min
+[wikipedia] 255,000 chunks | 2.32 GB train | 14.9 MB/s | eta 1 min
+[wikipedia] 260,000 chunks | 2.36 GB train | 15.0 MB/s | eta 1 min
+[wikipedia] 265,000 chunks | 2.41 GB train | 15.1 MB/s | eta 1 min
+[wikipedia] 280,000 chunks | 2.53 GB train | 15.3 MB/s | eta 1 min
+[wikipedia] 290,000 chunks | 2.61 GB train | 15.5 MB/s | eta 0 min
+[wikipedia] 295,000 chunks | 2.64 GB train | 15.5 MB/s | eta 0 min
+[wikipedia] 300,000 chunks | 2.68 GB train | 15.6 MB/s | eta 0 min
+  downloading 00006_wikipedia.com.jsonl.gz ...
+  downloaded 00006_wikipedia.com.jsonl.gz (176.8 MB in 6.5s)
+[wikipedia] 310,000 chunks | 2.75 GB train | 15.2 MB/s | eta 0 min
+[wikipedia] 315,000 chunks | 2.79 GB train | 15.2 MB/s | eta 0 min
+[wikipedia] 320,000 chunks | 2.82 GB train | 15.3 MB/s | eta 0 min
+[wikipedia] 325,000 chunks | 2.86 GB train | 15.3 MB/s | eta 0 min
+[wikipedia] 335,000 chunks | 2.93 GB train | 15.5 MB/s | eta 0 min
+[wikipedia] 340,000 chunks | 2.97 GB train | 15.6 MB/s | eta 0 min
+[wikipedia] done: 344,273 chunks, 3.00 GB train, 2.9 MB validation
+[stackexchange] 833 matching shards, budget 3,000,000,000 chars
+  downloading stackoverflow.com/documents/00000_se.jsonl.gz ...
+  downloaded stackoverflow.com/documents/00000_se.jsonl.gz (317.4 MB in 17.4s)
+[stackexchange] 5,000 chunks | 0.03 GB train | 1.5 MB/s | eta 33 min
+[stackexchange] 10,000 chunks | 0.05 GB train | 2.7 MB/s | eta 18 min
+[stackexchange] 15,000 chunks | 0.08 GB train | 3.8 MB/s | eta 13 min
+[stackexchange] 20,000 chunks | 0.11 GB train | 4.8 MB/s | eta 10 min
+[stackexchange] 25,000 chunks | 0.13 GB train | 5.5 MB/s | eta 9 min
+[stackexchange] 30,000 chunks | 0.15 GB train | 6.1 MB/s | eta 8 min
+[stackexchange] 35,000 chunks | 0.18 GB train | 6.7 MB/s | eta 7 min
+[stackexchange] 40,000 chunks | 0.20 GB train | 7.2 MB/s | eta 6 min
+[stackexchange] 45,000 chunks | 0.22 GB train | 7.6 MB/s | eta 6 min
+[stackexchange] 50,000 chunks | 0.24 GB train | 8.1 MB/s | eta 6 min
+[stackexchange] 55,000 chunks | 0.26 GB train | 8.4 MB/s | eta 5 min
+[stackexchange] 60,000 chunks | 0.28 GB train | 8.8 MB/s | eta 5 min
+[stackexchange] 65,000 chunks | 0.31 GB train | 9.1 MB/s | eta 5 min
+[stackexchange] 70,000 chunks | 0.33 GB train | 9.4 MB/s | eta 5 min
+[stackexchange] 75,000 chunks | 0.35 GB train | 9.6 MB/s | eta 5 min
+[stackexchange] 80,000 chunks | 0.37 GB train | 9.8 MB/s | eta 4 min
+[stackexchange] 85,000 chunks | 0.39 GB train | 10.0 MB/s | eta 4 min
+[stackexchange] 90,000 chunks | 0.41 GB train | 10.2 MB/s | eta 4 min
+[stackexchange] 95,000 chunks | 0.43 GB train | 10.4 MB/s | eta 4 min
+[stackexchange] 100,000 chunks | 0.45 GB train | 10.6 MB/s | eta 4 min
+[stackexchange] 105,000 chunks | 0.47 GB train | 10.8 MB/s | eta 4 min
+[stackexchange] 110,000 chunks | 0.48 GB train | 11.0 MB/s | eta 4 min
+[stackexchange] 115,000 chunks | 0.50 GB train | 11.2 MB/s | eta 4 min
+[stackexchange] 120,000 chunks | 0.52 GB train | 11.5 MB/s | eta 4 min
+[stackexchange] 125,000 chunks | 0.54 GB train | 11.7 MB/s | eta 4 min
+[stackexchange] 130,000 chunks | 0.56 GB train | 11.8 MB/s | eta 3 min
+[stackexchange] 135,000 chunks | 0.58 GB train | 11.9 MB/s | eta 3 min
+[stackexchange] 140,000 chunks | 0.60 GB train | 12.0 MB/s | eta 3 min
+[stackexchange] 145,000 chunks | 0.62 GB train | 12.2 MB/s | eta 3 min
+[stackexchange] 150,000 chunks | 0.63 GB train | 12.4 MB/s | eta 3 min
+[stackexchange] 155,000 chunks | 0.65 GB train | 12.4 MB/s | eta 3 min
+[stackexchange] 160,000 chunks | 0.67 GB train | 12.5 MB/s | eta 3 min
+[stackexchange] 165,000 chunks | 0.69 GB train | 12.5 MB/s | eta 3 min
+[stackexchange] 170,000 chunks | 0.71 GB train | 12.5 MB/s | eta 3 min
+[stackexchange] 175,000 chunks | 0.73 GB train | 12.5 MB/s | eta 3 min
+[stackexchange] 180,000 chunks | 0.75 GB train | 12.5 MB/s | eta 3 min
+[stackexchange] 185,000 chunks | 0.77 GB train | 12.6 MB/s | eta 3 min
+  downloading superuser.com/documents/00000_se.jsonl.gz ...
+  downloaded superuser.com/documents/00000_se.jsonl.gz (317.2 MB in 13.9s)
+[stackexchange] 190,000 chunks | 0.78 GB train | 10.3 MB/s | eta 4 min
+[stackexchange] 195,000 chunks | 0.79 GB train | 10.4 MB/s | eta 4 min
+[stackexchange] 200,000 chunks | 0.81 GB train | 10.5 MB/s | eta 3 min
+[stackexchange] 205,000 chunks | 0.82 GB train | 10.6 MB/s | eta 3 min
+[stackexchange] 210,000 chunks | 0.83 GB train | 10.7 MB/s | eta 3 min
+[stackexchange] 215,000 chunks | 0.84 GB train | 10.7 MB/s | eta 3 min
+[stackexchange] 220,000 chunks | 0.85 GB train | 10.8 MB/s | eta 3 min
+[stackexchange] 225,000 chunks | 0.86 GB train | 10.9 MB/s | eta 3 min
+[stackexchange] 230,000 chunks | 0.87 GB train | 10.9 MB/s | eta 3 min
+[stackexchange] 235,000 chunks | 0.88 GB train | 11.0 MB/s | eta 3 min
+[stackexchange] 240,000 chunks | 0.90 GB train | 11.1 MB/s | eta 3 min
+[stackexchange] 245,000 chunks | 0.91 GB train | 11.1 MB/s | eta 3 min
+[stackexchange] 250,000 chunks | 0.92 GB train | 11.2 MB/s | eta 3 min
+[stackexchange] 255,000 chunks | 0.93 GB train | 11.2 MB/s | eta 3 min
+[stackexchange] 260,000 chunks | 0.94 GB train | 11.3 MB/s | eta 3 min
+[stackexchange] 265,000 chunks | 0.95 GB train | 11.4 MB/s | eta 3 min
+[stackexchange] 270,000 chunks | 0.97 GB train | 11.4 MB/s | eta 3 min
+[stackexchange] 275,000 chunks | 0.98 GB train | 11.5 MB/s | eta 3 min
+[stackexchange] 280,000 chunks | 0.99 GB train | 11.6 MB/s | eta 3 min
+[stackexchange] 285,000 chunks | 1.00 GB train | 11.6 MB/s | eta 3 min
+[stackexchange] 290,000 chunks | 1.01 GB train | 11.7 MB/s | eta 3 min
+[stackexchange] 295,000 chunks | 1.03 GB train | 11.7 MB/s | eta 3 min
+[stackexchange] 300,000 chunks | 1.04 GB train | 11.8 MB/s | eta 3 min
+[stackexchange] 305,000 chunks | 1.05 GB train | 11.9 MB/s | eta 3 min
+[stackexchange] 310,000 chunks | 1.06 GB train | 11.9 MB/s | eta 3 min
+[stackexchange] 315,000 chunks | 1.07 GB train | 12.0 MB/s | eta 3 min
+[stackexchange] 320,000 chunks | 1.08 GB train | 12.0 MB/s | eta 3 min
+[stackexchange] 325,000 chunks | 1.10 GB train | 12.1 MB/s | eta 3 min
+[stackexchange] 330,000 chunks | 1.11 GB train | 12.1 MB/s | eta 3 min
+[stackexchange] 335,000 chunks | 1.12 GB train | 12.2 MB/s | eta 3 min
+[stackexchange] 340,000 chunks | 1.13 GB train | 12.2 MB/s | eta 3 min
+[stackexchange] 345,000 chunks | 1.14 GB train | 12.3 MB/s | eta 3 min
+[stackexchange] 350,000 chunks | 1.16 GB train | 12.4 MB/s | eta 2 min
+[stackexchange] 355,000 chunks | 1.17 GB train | 12.4 MB/s | eta 2 min
+[stackexchange] 360,000 chunks | 1.18 GB train | 12.5 MB/s | eta 2 min
+[stackexchange] 365,000 chunks | 1.19 GB train | 12.5 MB/s | eta 2 min
+[stackexchange] 370,000 chunks | 1.20 GB train | 12.6 MB/s | eta 2 min
+[stackexchange] 375,000 chunks | 1.21 GB train | 12.6 MB/s | eta 2 min
+[stackexchange] 380,000 chunks | 1.23 GB train | 12.7 MB/s | eta 2 min
+[stackexchange] 385,000 chunks | 1.24 GB train | 12.7 MB/s | eta 2 min
+[stackexchange] 390,000 chunks | 1.25 GB train | 12.8 MB/s | eta 2 min
+[stackexchange] 395,000 chunks | 1.26 GB train | 12.8 MB/s | eta 2 min
+[stackexchange] 400,000 chunks | 1.27 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 405,000 chunks | 1.29 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 410,000 chunks | 1.30 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 415,000 chunks | 1.31 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 420,000 chunks | 1.32 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 425,000 chunks | 1.33 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 430,000 chunks | 1.35 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 435,000 chunks | 1.36 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 440,000 chunks | 1.37 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 445,000 chunks | 1.38 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 450,000 chunks | 1.39 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 455,000 chunks | 1.41 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 460,000 chunks | 1.42 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 465,000 chunks | 1.43 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 470,000 chunks | 1.44 GB train | 12.9 MB/s | eta 2 min
+[stackexchange] 475,000 chunks | 1.46 GB train | 13.0 MB/s | eta 2 min
+[stackexchange] 480,000 chunks | 1.47 GB train | 13.0 MB/s | eta 2 min
+[stackexchange] 485,000 chunks | 1.48 GB train | 13.1 MB/s | eta 2 min
+[stackexchange] 490,000 chunks | 1.49 GB train | 13.1 MB/s | eta 2 min
+  downloading serverfault.com/documents/00000_se.jsonl.gz ...
+  downloaded serverfault.com/documents/00000_se.jsonl.gz (311.7 MB in 7.1s)
+[stackexchange] 495,000 chunks | 1.51 GB train | 12.4 MB/s | eta 2 min
+[stackexchange] 500,000 chunks | 1.53 GB train | 12.4 MB/s | eta 2 min
+[stackexchange] 505,000 chunks | 1.54 GB train | 12.4 MB/s | eta 2 min
+[stackexchange] 510,000 chunks | 1.55 GB train | 12.4 MB/s | eta 2 min
+[stackexchange] 515,000 chunks | 1.57 GB train | 12.4 MB/s | eta 2 min
+[stackexchange] 520,000 chunks | 1.58 GB train | 12.4 MB/s | eta 2 min
+[stackexchange] 525,000 chunks | 1.59 GB train | 12.5 MB/s | eta 2 min
+[stackexchange] 530,000 chunks | 1.61 GB train | 12.5 MB/s | eta 2 min
+[stackexchange] 535,000 chunks | 1.62 GB train | 12.5 MB/s | eta 2 min
+[stackexchange] 540,000 chunks | 1.63 GB train | 12.5 MB/s | eta 2 min
+[stackexchange] 545,000 chunks | 1.64 GB train | 12.5 MB/s | eta 2 min
+[stackexchange] 550,000 chunks | 1.66 GB train | 12.5 MB/s | eta 2 min
+[stackexchange] 555,000 chunks | 1.67 GB train | 12.6 MB/s | eta 2 min
+[stackexchange] 560,000 chunks | 1.68 GB train | 12.6 MB/s | eta 2 min
+[stackexchange] 565,000 chunks | 1.70 GB train | 12.6 MB/s | eta 2 min
+[stackexchange] 570,000 chunks | 1.71 GB train | 12.6 MB/s | eta 2 min
+[stackexchange] 575,000 chunks | 1.72 GB train | 12.6 MB/s | eta 2 min
+[stackexchange] 580,000 chunks | 1.74 GB train | 12.6 MB/s | eta 2 min
+[stackexchange] 585,000 chunks | 1.75 GB train | 12.6 MB/s | eta 2 min
+[stackexchange] 590,000 chunks | 1.76 GB train | 12.7 MB/s | eta 2 min
+[stackexchange] 595,000 chunks | 1.78 GB train | 12.7 MB/s | eta 2 min
+[stackexchange] 600,000 chunks | 1.79 GB train | 12.7 MB/s | eta 2 min
+[stackexchange] 605,000 chunks | 1.80 GB train | 12.7 MB/s | eta 2 min
+[stackexchange] 610,000 chunks | 1.82 GB train | 12.7 MB/s | eta 2 min
+[stackexchange] 615,000 chunks | 1.83 GB train | 12.7 MB/s | eta 2 min
+[stackexchange] 620,000 chunks | 1.84 GB train | 12.7 MB/s | eta 2 min
+[stackexchange] 625,000 chunks | 1.86 GB train | 12.7 MB/s | eta 1 min
+[stackexchange] 630,000 chunks | 1.87 GB train | 12.7 MB/s | eta 1 min
+[stackexchange] 635,000 chunks | 1.89 GB train | 12.7 MB/s | eta 1 min
+[stackexchange] 640,000 chunks | 1.90 GB train | 12.8 MB/s | eta 1 min
+[stackexchange] 645,000 chunks | 1.91 GB train | 12.8 MB/s | eta 1 min
+[stackexchange] 650,000 chunks | 1.93 GB train | 12.8 MB/s | eta 1 min
+[stackexchange] 655,000 chunks | 1.94 GB train | 12.8 MB/s | eta 1 min
+[stackexchange] 660,000 chunks | 1.96 GB train | 12.9 MB/s | eta 1 min
+[stackexchange] 665,000 chunks | 1.97 GB train | 12.9 MB/s | eta 1 min
+[stackexchange] 670,000 chunks | 1.99 GB train | 12.9 MB/s | eta 1 min
+[stackexchange] 675,000 chunks | 2.00 GB train | 12.9 MB/s | eta 1 min
+[stackexchange] 680,000 chunks | 2.01 GB train | 12.9 MB/s | eta 1 min
+[stackexchange] 685,000 chunks | 2.03 GB train | 12.9 MB/s | eta 1 min
+[stackexchange] 690,000 chunks | 2.04 GB train | 12.9 MB/s | eta 1 min
+[stackexchange] 695,000 chunks | 2.06 GB train | 12.9 MB/s | eta 1 min
+[stackexchange] 700,000 chunks | 2.07 GB train | 13.0 MB/s | eta 1 min
+[stackexchange] 705,000 chunks | 2.08 GB train | 13.0 MB/s | eta 1 min
+[stackexchange] 710,000 chunks | 2.10 GB train | 13.0 MB/s | eta 1 min
+[stackexchange] 715,000 chunks | 2.11 GB train | 13.0 MB/s | eta 1 min
+[stackexchange] 720,000 chunks | 2.13 GB train | 13.1 MB/s | eta 1 min
+[stackexchange] 725,000 chunks | 2.14 GB train | 13.1 MB/s | eta 1 min
+[stackexchange] 730,000 chunks | 2.15 GB train | 13.1 MB/s | eta 1 min
+[stackexchange] 735,000 chunks | 2.17 GB train | 13.2 MB/s | eta 1 min
+[stackexchange] 740,000 chunks | 2.18 GB train | 13.2 MB/s | eta 1 min
+[stackexchange] 745,000 chunks | 2.20 GB train | 13.2 MB/s | eta 1 min
+[stackexchange] 750,000 chunks | 2.21 GB train | 13.3 MB/s | eta 1 min
+[stackexchange] 755,000 chunks | 2.22 GB train | 13.3 MB/s | eta 1 min
+[stackexchange] 760,000 chunks | 2.24 GB train | 13.3 MB/s | eta 1 min
+[stackexchange] 765,000 chunks | 2.25 GB train | 13.3 MB/s | eta 1 min
+[stackexchange] 770,000 chunks | 2.27 GB train | 13.4 MB/s | eta 1 min
+  downloading physics.stackexchange.com/documents/00000_se.jsonl.gz ...
+  downloaded physics.stackexchange.com/documents/00000_se.jsonl.gz (308.9 MB in 12.3s)
+[stackexchange] 775,000 chunks | 2.29 GB train | 12.5 MB/s | eta 1 min
+[stackexchange] 780,000 chunks | 2.32 GB train | 12.5 MB/s | eta 1 min
+[stackexchange] 785,000 chunks | 2.34 GB train | 12.6 MB/s | eta 1 min
+[stackexchange] 790,000 chunks | 2.36 GB train | 12.6 MB/s | eta 1 min
+[stackexchange] 795,000 chunks | 2.38 GB train | 12.7 MB/s | eta 1 min
+[stackexchange] 800,000 chunks | 2.40 GB train | 12.7 MB/s | eta 1 min
+[stackexchange] 805,000 chunks | 2.42 GB train | 12.7 MB/s | eta 1 min
+[stackexchange] 810,000 chunks | 2.44 GB train | 12.8 MB/s | eta 1 min
+[stackexchange] 815,000 chunks | 2.46 GB train | 12.8 MB/s | eta 1 min
+[stackexchange] 820,000 chunks | 2.47 GB train | 12.8 MB/s | eta 1 min
+[stackexchange] 825,000 chunks | 2.49 GB train | 12.8 MB/s | eta 1 min
+[stackexchange] 830,000 chunks | 2.51 GB train | 12.9 MB/s | eta 1 min
+[stackexchange] 835,000 chunks | 2.53 GB train | 12.9 MB/s | eta 1 min
+[stackexchange] 840,000 chunks | 2.55 GB train | 12.9 MB/s | eta 1 min
+[stackexchange] 845,000 chunks | 2.57 GB train | 13.0 MB/s | eta 1 min
+[stackexchange] 850,000 chunks | 2.58 GB train | 13.0 MB/s | eta 1 min
+[stackexchange] 855,000 chunks | 2.60 GB train | 13.0 MB/s | eta 1 min
+[stackexchange] 860,000 chunks | 2.62 GB train | 13.1 MB/s | eta 0 min
+[stackexchange] 865,000 chunks | 2.63 GB train | 13.1 MB/s | eta 0 min
+[stackexchange] 870,000 chunks | 2.65 GB train | 13.1 MB/s | eta 0 min
+[stackexchange] 875,000 chunks | 2.67 GB train | 13.2 MB/s | eta 0 min
+[stackexchange] 880,000 chunks | 2.68 GB train | 13.2 MB/s | eta 0 min
+[stackexchange] 885,000 chunks | 2.70 GB train | 13.2 MB/s | eta 0 min
+[stackexchange] 890,000 chunks | 2.72 GB train | 13.2 MB/s | eta 0 min
+[stackexchange] 895,000 chunks | 2.73 GB train | 13.3 MB/s | eta 0 min
+[stackexchange] 900,000 chunks | 2.75 GB train | 13.3 MB/s | eta 0 min
+[stackexchange] 905,000 chunks | 2.77 GB train | 13.3 MB/s | eta 0 min
+[stackexchange] 910,000 chunks | 2.78 GB train | 13.3 MB/s | eta 0 min
+[stackexchange] 915,000 chunks | 2.80 GB train | 13.3 MB/s | eta 0 min
+[stackexchange] 920,000 chunks | 2.82 GB train | 13.3 MB/s | eta 0 min
+[stackexchange] 925,000 chunks | 2.83 GB train | 13.4 MB/s | eta 0 min
+[stackexchange] 930,000 chunks | 2.85 GB train | 13.4 MB/s | eta 0 min
+[stackexchange] 935,000 chunks | 2.87 GB train | 13.4 MB/s | eta 0 min
+[stackexchange] 940,000 chunks | 2.89 GB train | 13.4 MB/s | eta 0 min
+[stackexchange] 945,000 chunks | 2.90 GB train | 13.5 MB/s | eta 0 min
+[stackexchange] 950,000 chunks | 2.92 GB train | 13.5 MB/s | eta 0 min
+[stackexchange] 955,000 chunks | 2.94 GB train | 13.5 MB/s | eta 0 min
+[stackexchange] 960,000 chunks | 2.96 GB train | 13.5 MB/s | eta 0 min
+[stackexchange] 965,000 chunks | 2.98 GB train | 13.6 MB/s | eta 0 min
+[stackexchange] 970,000 chunks | 2.99 GB train | 13.6 MB/s | eta 0 min
+[stackexchange] done: 971,138 chunks, 3.00 GB train, 2.9 MB validation
+[books] 30 matching shards, budget 2,000,000,000 chars
+  downloading v0/documents/00000_pg.jsonl.gz ...
+  downloaded v0/documents/00000_pg.jsonl.gz (350.0 MB in 12.8s)
+[books] 10,000 chunks | 0.19 GB train | 9.0 MB/s | eta 3 min
+  downloading v0/documents/00001_pg.jsonl.gz ...
+  downloaded v0/documents/00001_pg.jsonl.gz (350.9 MB in 10.8s)
+[books] 55,000 chunks | 1.07 GB train | 14.6 MB/s | eta 1 min
+  downloading v0/documents/00002_pg.jsonl.gz ...
+  downloaded v0/documents/00002_pg.jsonl.gz (347.3 MB in 7.4s)
+[books] done: 102,853 chunks, 2.00 GB train, 2.9 MB validation
+[arxiv] 22 matching shards, budget 2,000,000,000 chars
+  downloading 00000_arxiv-papers.jsonl.gz ...
+  downloaded 00000_arxiv-papers.jsonl.gz (281.8 MB in 5.9s)
+[arxiv] 5,000 chunks | 0.08 GB train | 7.6 MB/s | eta 4 min
+[arxiv] 30,000 chunks | 0.50 GB train | 16.1 MB/s | eta 2 min
+[arxiv] 35,000 chunks | 0.59 GB train | 16.7 MB/s | eta 1 min
+  downloading 00001_arxiv-papers.jsonl.gz ...
+  downloaded 00001_arxiv-papers.jsonl.gz (285.4 MB in 14.9s)
+[arxiv] 85,000 chunks | 1.46 GB train | 15.7 MB/s | eta 1 min
+[arxiv] 100,000 chunks | 1.72 GB train | 16.4 MB/s | eta 0 min
+[arxiv] 105,000 chunks | 1.80 GB train | 16.7 MB/s | eta 0 min
+  downloading 00002_arxiv-papers.jsonl.gz ...
+  downloaded 00002_arxiv-papers.jsonl.gz (289.0 MB in 7.2s)
+[arxiv] 115,000 chunks | 1.98 GB train | 16.0 MB/s | eta 0 min
+[arxiv] done: 116,134 chunks, 2.00 GB train, 2.9 MB validation
+[pubmed] 17 matching shards, budget 2,000,000,000 chars
+  downloading data/00000_pubmedcentral.jsonl.gz ...
+  downloaded data/00000_pubmedcentral.jsonl.gz (2777.6 MB in 57.3s)
+[pubmed] 5,000 chunks | 0.07 GB train | 1.2 MB/s | eta 27 min
+[pubmed] 20,000 chunks | 0.29 GB train | 4.1 MB/s | eta 7 min
+[pubmed] 25,000 chunks | 0.36 GB train | 5.0 MB/s | eta 5 min
+[pubmed] 55,000 chunks | 0.82 GB train | 8.5 MB/s | eta 2 min
+[pubmed] 60,000 chunks | 0.87 GB train | 8.9 MB/s | eta 2 min
+[pubmed] 65,000 chunks | 0.89 GB train | 9.0 MB/s | eta 2 min
+[pubmed] 70,000 chunks | 0.93 GB train | 9.2 MB/s | eta 2 min
+[pubmed] 80,000 chunks | 1.05 GB train | 9.9 MB/s | eta 2 min
+[pubmed] 85,000 chunks | 1.12 GB train | 10.2 MB/s | eta 1 min
+[pubmed] 115,000 chunks | 1.57 GB train | 11.9 MB/s | eta 1 min
+[pubmed] 120,000 chunks | 1.65 GB train | 12.1 MB/s | eta 0 min
+[pubmed] 140,000 chunks | 1.95 GB train | 12.8 MB/s | eta 0 min
+[pubmed] done: 142,990 chunks, 2.00 GB train, 2.9 MB validation
+[commoncrawl] 53 matching shards, budget 2,000,000,000 chars
+  downloading dolma-cccc-filtered-0000.json.gz ...
+  downloaded dolma-cccc-filtered-0000.json.gz (452.9 MB in 12.6s)
+[commoncrawl] 5,000 chunks | 0.03 GB train | 2.0 MB/s | eta 17 min
+[commoncrawl] 10,000 chunks | 0.05 GB train | 3.4 MB/s | eta 10 min
+[commoncrawl] 15,000 chunks | 0.08 GB train | 4.4 MB/s | eta 7 min
+[commoncrawl] 20,000 chunks | 0.10 GB train | 5.5 MB/s | eta 6 min
+[commoncrawl] 30,000 chunks | 0.14 GB train | 7.1 MB/s | eta 4 min
+[commoncrawl] 35,000 chunks | 0.17 GB train | 7.6 MB/s | eta 4 min
+[commoncrawl] 40,000 chunks | 0.19 GB train | 8.1 MB/s | eta 4 min
+[commoncrawl] 45,000 chunks | 0.21 GB train | 8.5 MB/s | eta 4 min
+[commoncrawl] 50,000 chunks | 0.22 GB train | 8.8 MB/s | eta 3 min
+[commoncrawl] 55,000 chunks | 0.24 GB train | 9.2 MB/s | eta 3 min
+[commoncrawl] 60,000 chunks | 0.26 GB train | 9.5 MB/s | eta 3 min
+[commoncrawl] 65,000 chunks | 0.28 GB train | 9.8 MB/s | eta 3 min
+[commoncrawl] 70,000 chunks | 0.29 GB train | 10.0 MB/s | eta 3 min
+[commoncrawl] 75,000 chunks | 0.31 GB train | 10.2 MB/s | eta 3 min
+[commoncrawl] 80,000 chunks | 0.32 GB train | 10.4 MB/s | eta 3 min
+[commoncrawl] 85,000 chunks | 0.33 GB train | 10.6 MB/s | eta 3 min
+[commoncrawl] 90,000 chunks | 0.35 GB train | 10.7 MB/s | eta 3 min
+[commoncrawl] 95,000 chunks | 0.36 GB train | 10.8 MB/s | eta 3 min
+[commoncrawl] 100,000 chunks | 0.38 GB train | 11.0 MB/s | eta 2 min
+[commoncrawl] 105,000 chunks | 0.40 GB train | 11.1 MB/s | eta 2 min
+[commoncrawl] 110,000 chunks | 0.41 GB train | 11.4 MB/s | eta 2 min
+[commoncrawl] 115,000 chunks | 0.43 GB train | 11.6 MB/s | eta 2 min
+[commoncrawl] 120,000 chunks | 0.46 GB train | 11.9 MB/s | eta 2 min
+[commoncrawl] 125,000 chunks | 0.48 GB train | 12.1 MB/s | eta 2 min
+[commoncrawl] 130,000 chunks | 0.51 GB train | 12.4 MB/s | eta 2 min
+[commoncrawl] 145,000 chunks | 0.58 GB train | 12.8 MB/s | eta 2 min
+[commoncrawl] 150,000 chunks | 0.61 GB train | 12.8 MB/s | eta 2 min
+[commoncrawl] 160,000 chunks | 0.65 GB train | 12.9 MB/s | eta 2 min
+[commoncrawl] 165,000 chunks | 0.67 GB train | 12.9 MB/s | eta 2 min
+[commoncrawl] 170,000 chunks | 0.69 GB train | 13.0 MB/s | eta 2 min
+[commoncrawl] 175,000 chunks | 0.70 GB train | 13.0 MB/s | eta 2 min
+[commoncrawl] 180,000 chunks | 0.72 GB train | 13.0 MB/s | eta 2 min
+[commoncrawl] 185,000 chunks | 0.74 GB train | 13.0 MB/s | eta 2 min
+[commoncrawl] 190,000 chunks | 0.75 GB train | 13.1 MB/s | eta 2 min
+[commoncrawl] 195,000 chunks | 0.77 GB train | 13.2 MB/s | eta 2 min
+[commoncrawl] 200,000 chunks | 0.79 GB train | 13.3 MB/s | eta 2 min
+[commoncrawl] 205,000 chunks | 0.80 GB train | 13.3 MB/s | eta 1 min
+[commoncrawl] 210,000 chunks | 0.82 GB train | 13.4 MB/s | eta 1 min
+[commoncrawl] 215,000 chunks | 0.83 GB train | 13.4 MB/s | eta 1 min
+[commoncrawl] 220,000 chunks | 0.86 GB train | 13.6 MB/s | eta 1 min
+[commoncrawl] 235,000 chunks | 0.94 GB train | 13.7 MB/s | eta 1 min
+[commoncrawl] 240,000 chunks | 0.96 GB train | 13.9 MB/s | eta 1 min
+[commoncrawl] 245,000 chunks | 0.99 GB train | 14.0 MB/s | eta 1 min
+[commoncrawl] 250,000 chunks | 1.01 GB train | 14.1 MB/s | eta 1 min
+[commoncrawl] 255,000 chunks | 1.03 GB train | 14.2 MB/s | eta 1 min
+[commoncrawl] 260,000 chunks | 1.05 GB train | 14.3 MB/s | eta 1 min
+[commoncrawl] 265,000 chunks | 1.07 GB train | 14.4 MB/s | eta 1 min
+[commoncrawl] 275,000 chunks | 1.10 GB train | 14.5 MB/s | eta 1 min
+[commoncrawl] 280,000 chunks | 1.11 GB train | 14.5 MB/s | eta 1 min
+[commoncrawl] 285,000 chunks | 1.13 GB train | 14.6 MB/s | eta 1 min
+  downloading dolma-cccc-filtered-0001.json.gz ...
+  downloaded dolma-cccc-filtered-0001.json.gz (490.9 MB in 14.9s)
+[commoncrawl] 290,000 chunks | 1.15 GB train | 12.3 MB/s | eta 1 min
+[commoncrawl] 295,000 chunks | 1.18 GB train | 12.4 MB/s | eta 1 min
+[commoncrawl] 300,000 chunks | 1.21 GB train | 12.4 MB/s | eta 1 min
+[commoncrawl] 305,000 chunks | 1.23 GB train | 12.5 MB/s | eta 1 min
+[commoncrawl] 310,000 chunks | 1.26 GB train | 12.6 MB/s | eta 1 min
+[commoncrawl] 315,000 chunks | 1.28 GB train | 12.7 MB/s | eta 1 min
+[commoncrawl] 320,000 chunks | 1.31 GB train | 12.8 MB/s | eta 1 min
+[commoncrawl] 330,000 chunks | 1.35 GB train | 12.9 MB/s | eta 1 min
+[commoncrawl] 335,000 chunks | 1.37 GB train | 12.9 MB/s | eta 1 min
+[commoncrawl] 340,000 chunks | 1.38 GB train | 13.0 MB/s | eta 1 min
+[commoncrawl] 345,000 chunks | 1.40 GB train | 13.0 MB/s | eta 1 min
+[commoncrawl] 350,000 chunks | 1.41 GB train | 13.1 MB/s | eta 1 min
+[commoncrawl] 355,000 chunks | 1.44 GB train | 13.1 MB/s | eta 1 min
+[commoncrawl] 360,000 chunks | 1.47 GB train | 13.2 MB/s | eta 1 min
+[commoncrawl] 365,000 chunks | 1.49 GB train | 13.3 MB/s | eta 1 min
+[commoncrawl] 375,000 chunks | 1.55 GB train | 13.3 MB/s | eta 1 min
+[commoncrawl] 380,000 chunks | 1.57 GB train | 13.3 MB/s | eta 1 min
+[commoncrawl] 385,000 chunks | 1.59 GB train | 13.4 MB/s | eta 1 min
+[commoncrawl] 390,000 chunks | 1.62 GB train | 13.4 MB/s | eta 0 min
+[commoncrawl] 395,000 chunks | 1.64 GB train | 13.5 MB/s | eta 0 min
+[commoncrawl] 400,000 chunks | 1.66 GB train | 13.6 MB/s | eta 0 min
+[commoncrawl] 405,000 chunks | 1.68 GB train | 13.6 MB/s | eta 0 min
+[commoncrawl] 410,000 chunks | 1.69 GB train | 13.7 MB/s | eta 0 min
+[commoncrawl] 415,000 chunks | 1.71 GB train | 13.7 MB/s | eta 0 min
+[commoncrawl] 420,000 chunks | 1.74 GB train | 13.8 MB/s | eta 0 min
+[commoncrawl] 425,000 chunks | 1.77 GB train | 13.9 MB/s | eta 0 min
+[commoncrawl] 430,000 chunks | 1.79 GB train | 13.9 MB/s | eta 0 min
+[commoncrawl] 435,000 chunks | 1.82 GB train | 14.0 MB/s | eta 0 min
+[commoncrawl] 440,000 chunks | 1.84 GB train | 14.1 MB/s | eta 0 min
+[commoncrawl] 445,000 chunks | 1.87 GB train | 14.1 MB/s | eta 0 min
+[commoncrawl] 455,000 chunks | 1.91 GB train | 14.2 MB/s | eta 0 min
+[commoncrawl] 460,000 chunks | 1.93 GB train | 14.2 MB/s | eta 0 min
+[commoncrawl] 465,000 chunks | 1.95 GB train | 14.3 MB/s | eta 0 min
+[commoncrawl] 470,000 chunks | 1.98 GB train | 14.4 MB/s | eta 0 min
+[commoncrawl] done: 473,323 chunks, 2.00 GB train, 2.9 MB validation
+
+Wrote 19.98 GB train + 20.0 MB validation (2,662,715 chunks) -> /home/player6/model/data/common-pile-mix
+Manifest: data/common-pile-mix/manifest.json

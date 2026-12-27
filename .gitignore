@@ -1,0 +1,9 @@
+# Large training data and model checkpoints (kept locally, not in git)
+data/
+checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

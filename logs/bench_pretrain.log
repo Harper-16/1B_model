@@ -1,0 +1,26 @@
+cwd: /home/player6/model
+=== CONFIG mode=fp32 threads=8 batch=2 ===
+init 8.6s rss=4.46GB
+  step 0: 30.23s loss=9.4787 rss=3.01GB
+  step 1: 37.02s loss=9.3366 rss=3.85GB
+  step 2: 27.28s loss=8.9833 rss=4.09GB
+  step 3: 26.41s loss=9.2239 rss=4.09GB
+  step 4: 26.37s loss=9.1545 rss=4.09GB
+RESULT mode=fp32 threads=8 batch=2 s_per_step=29.27 tok_per_s=8.7 rss=4.09GB
+=== CONFIG mode=fp32 threads=12 batch=2 ===
+init 8.9s rss=4.46GB
+  step 0: 38.86s loss=9.3113 rss=4.09GB
+  step 1: 31.43s loss=9.3593 rss=4.09GB
+  step 2: 32.07s loss=8.7832 rss=4.09GB
+  step 3: 28.75s loss=9.9736 rss=4.09GB
+  step 4: 30.06s loss=9.6724 rss=4.09GB
+RESULT mode=fp32 threads=12 batch=2 s_per_step=30.58 tok_per_s=8.4 rss=4.09GB
+=== CONFIG mode=fp32 threads=12 batch=4 ===
+init 8.3s rss=4.64GB
+  step 0: 50.34s loss=9.5100 rss=4.18GB
+  step 1: 45.57s loss=9.3285 rss=4.11GB
+  step 2: 48.31s loss=8.9262 rss=4.09GB
+  step 3: 45.61s loss=9.5685 rss=4.11GB
+  step 4: 45.65s loss=9.8480 rss=4.11GB
+RESULT mode=fp32 threads=12 batch=4 s_per_step=46.28 tok_per_s=11.1 rss=4.11GB
+=== BENCH DONE ===

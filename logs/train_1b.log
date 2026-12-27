@@ -1,0 +1,52 @@
+Tokenized train.txt: 6,111,580 tokens.
+Tokenized validation.txt: 325,368 tokens.
+Architecture: 1,080,133,632 parameters, randomly initialized.
+Device: cpu; rss: 4.65 GB; train tokens: 6,111,580; validation tokens: 325,368
+Steps: 300 (from 0); seq-len: 128; batch: 2 (256 tokens/step)
+step     1/300 | loss 9.3350 | lr 1.00e-03 | 41.2s/step | eta 205m | rss 4.41 GB
+step    10/300 | loss 9.2879 | lr 1.99e-03 | 41.4s/step | eta 200m | rss 3.88 GB
+step    20/300 | loss 8.9080 | lr 3.96e-03 | 41.7s/step | eta 195m | rss 3.99 GB
+  saved checkpoint at step 25 (rss 4.45 GB)
+step    30/300 | loss 9.4213 | lr 5.85e-03 | 42.4s/step | eta 191m | rss 3.83 GB
+step    40/300 | loss 7.7585 | lr 7.65e-03 | 42.6s/step | eta 185m | rss 3.96 GB
+step    50/300 | loss 7.9599 | lr 9.33e-03 | 43.2s/step | eta 180m | rss 4.44 GB
+  saved checkpoint at step 50 (rss 4.01 GB)
+step    60/300 | loss 7.9021 | lr 9.05e-03 | 43.9s/step | eta 176m | rss 4.09 GB
+step    70/300 | loss 7.6428 | lr 8.72e-03 | 42.7s/step | eta 164m | rss 3.51 GB
+  saved checkpoint at step 75 (rss 4.00 GB)
+step    80/300 | loss 7.4680 | lr 8.35e-03 | 38.7s/step | eta 142m | rss 5.46 GB
+step    90/300 | loss 7.6310 | lr 7.94e-03 | 30.4s/step | eta 106m | rss 5.53 GB
+step   100/300 | loss 7.9211 | lr 7.50e-03 | 24.7s/step | eta 82m | rss 5.54 GB
+  validation loss: 7.6365
+  saved checkpoint at step 100 (rss 4.87 GB)
+step   110/300 | loss 7.5222 | lr 7.03e-03 | 25.0s/step | eta 79m | rss 5.55 GB
+step   120/300 | loss 7.6203 | lr 6.55e-03 | 22.0s/step | eta 66m | rss 5.56 GB
+  saved checkpoint at step 125 (rss 5.49 GB)
+step   130/300 | loss 7.8466 | lr 6.04e-03 | 20.8s/step | eta 59m | rss 5.51 GB
+step   140/300 | loss 7.4904 | lr 5.52e-03 | 22.7s/step | eta 61m | rss 5.52 GB
+step   150/300 | loss 7.6273 | lr 5.00e-03 | 20.8s/step | eta 52m | rss 5.54 GB
+  saved checkpoint at step 150 (rss 5.19 GB)
+step   160/300 | loss 7.5954 | lr 4.48e-03 | 18.7s/step | eta 44m | rss 5.54 GB
+step   170/300 | loss 7.3682 | lr 3.96e-03 | 17.2s/step | eta 37m | rss 5.53 GB
+  saved checkpoint at step 175 (rss 4.72 GB)
+step   180/300 | loss 7.8009 | lr 3.45e-03 | 16.9s/step | eta 34m | rss 5.53 GB
+step   190/300 | loss 7.4296 | lr 2.97e-03 | 17.2s/step | eta 32m | rss 5.53 GB
+step   200/300 | loss 7.6162 | lr 2.50e-03 | 16.7s/step | eta 28m | rss 5.55 GB
+  validation loss: 7.4143
+  saved checkpoint at step 200 (rss 5.14 GB)
+step   210/300 | loss 7.1952 | lr 2.06e-03 | 17.1s/step | eta 26m | rss 5.56 GB
+step   220/300 | loss 7.3975 | lr 1.65e-03 | 17.9s/step | eta 24m | rss 5.53 GB
+  saved checkpoint at step 225 (rss 5.14 GB)
+step   230/300 | loss 7.1497 | lr 1.28e-03 | 18.3s/step | eta 21m | rss 5.56 GB
+step   240/300 | loss 7.6874 | lr 1.00e-03 | 17.6s/step | eta 18m | rss 5.53 GB
+step   250/300 | loss 7.2766 | lr 1.00e-03 | 16.4s/step | eta 14m | rss 5.55 GB
+  saved checkpoint at step 250 (rss 4.85 GB)
+step   260/300 | loss 7.3309 | lr 1.00e-03 | 16.3s/step | eta 11m | rss 5.54 GB
+step   270/300 | loss 7.3196 | lr 1.00e-03 | 16.1s/step | eta 8m | rss 5.55 GB
+  saved checkpoint at step 275 (rss 5.54 GB)
+step   280/300 | loss 7.5104 | lr 1.00e-03 | 15.7s/step | eta 5m | rss 5.53 GB
+step   290/300 | loss 7.4013 | lr 1.00e-03 | 16.1s/step | eta 3m | rss 5.54 GB
+step   300/300 | loss 7.3433 | lr 1.00e-03 | 15.6s/step | eta 0m | rss 5.52 GB
+  validation loss: 7.2918
+  saved checkpoint at step 300 (rss 5.52 GB)
+Saved scratch-trained model to /home/player6/Model-Az/AE-Assistant/checkpoints/scratch/scratch-1b/final.pt (126.6 min for 300 steps)

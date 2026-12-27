@@ -1,0 +1,23 @@
+Architecture: 1,080,133,632 parameters, randomly initialized.
+Device: cpu; rss: 4.56 GB; train tokens: 15,631,162; validation tokens: 391,136
+Steps: 30,530 (from 0); seq-len: 128; batch: 4 (512 tokens/step)
+step     1/30530 | loss 9.3963 | lr 1.00e-03 | 55.3s/step | eta 28136m | rss 4.09 GB
+step    10/30530 | loss 9.0173 | lr 2.00e-03 | 41.0s/step | eta 20868m | rss 4.09 GB
+step    20/30530 | loss 8.3036 | lr 4.00e-03 | 41.0s/step | eta 20856m | rss 4.09 GB
+step    30/30530 | loss 7.9984 | lr 6.00e-03 | 40.7s/step | eta 20695m | rss 4.09 GB
+step    40/30530 | loss 8.4422 | lr 8.00e-03 | 39.8s/step | eta 20218m | rss 4.09 GB
+step    50/30530 | loss 8.1552 | lr 1.00e-02 | 39.0s/step | eta 19836m | rss 4.09 GB
+  saved checkpoint at step 50 (rss 4.09 GB)
+step    60/30530 | loss 7.6781 | lr 1.00e-02 | 39.5s/step | eta 20074m | rss 4.09 GB
+step    70/30530 | loss 7.7809 | lr 1.00e-02 | 38.5s/step | eta 19530m | rss 4.09 GB
+Architecture: 1,080,133,632 parameters, resumed checkpoint.
+Device: cpu; rss: 3.04 GB; train tokens: 15,631,162; validation tokens: 391,136
+Steps: 30,530 (from 50); seq-len: 128; batch: 4 (512 tokens/step)
+step    60/30530 | loss 7.2848 | lr 1.00e-02 | 44.2s/step | eta 22439m | rss 3.95 GB
+step    70/30530 | loss 7.4693 | lr 1.00e-02 | 46.9s/step | eta 23790m | rss 3.84 GB
+step    80/30530 | loss 7.3792 | lr 1.00e-02 | 50.2s/step | eta 25489m | rss 3.16 GB
+step    90/30530 | loss 7.5325 | lr 1.00e-02 | 51.5s/step | eta 26127m | rss 4.03 GB
+step   100/30530 | loss 7.7465 | lr 1.00e-02 | 51.0s/step | eta 25852m | rss 4.09 GB
+  saved checkpoint at step 100 (rss 3.74 GB)
+step   110/30530 | loss 7.5080 | lr 1.00e-02 | 44.3s/step | eta 22459m | rss 4.09 GB
+step   120/30530 | loss 7.7037 | lr 1.00e-02 | 48.5s/step | eta 24587m | rss 2.75 GB

@@ -1,0 +1,16 @@
+Tokenizer sample: 7 files, up to 28,571,428 chars each
+  data/common-pile-mix/arxiv/train.jsonl
+  data/common-pile-mix/books/train.jsonl
+  data/common-pile-mix/commoncrawl/train.jsonl
+  data/common-pile-mix/pubmed/train.jsonl
+  data/common-pile-mix/stackexchange/train.jsonl
+  data/common-pile-mix/wikipedia/train.jsonl
+  data/common-pile-mix/youtube/train.jsonl
+  data/chat_polish.jsonl (chat)
+  data/chat_sft.jsonl (chat)
+  data/chat_sft_greet.jsonl (chat)
+  data/conversation_mix.jsonl (chat)
+
+
+
+Saved 32,768-token tokenizer to data/tokenizer_32k.json
