@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Pretrain the custom Transformer from random weights on local text."""
+"""Pretrain the small 17M Scratch Transformer from random weights on local text."""
 
 import argparse
 import math
 import os
 import random
+import sys
 from array import array
 from pathlib import Path
 
@@ -13,14 +14,11 @@ import torch
 from tokenizers import Tokenizer
 
 # Allow running this file directly from anywhere inside the project.
-import sys
-from pathlib import Path
-
-_ROOT = Path(__file__).resolve().parents[1]
+_ROOT = Path(__file__).resolve().parents[2]
 if str(_ROOT) not in sys.path:
     sys.path.insert(0, str(_ROOT))
 
-from scratch.scratch_model import ModelConfig, create_model
+from scratch_transformer.transformer import ModelConfig, create_model
 
 
 def parse_args():
@@ -69,7 +67,7 @@ def tokenize_text(text_path: Path, token_path: Path, tokenizer: Tokenizer) -> in
 
 def load_tokens(text_path: Path, cache_path: Path, tokenizer: Tokenizer) -> np.memmap:
     if not text_path.is_file():
-        raise SystemExit(f"Missing text corpus: {text_path}. Run data_prep/download_pretrain_data.py first.")
+        raise SystemExit(f"Missing text corpus: {text_path}. Run data_preparation/download_pretrain_data.py first.")
     if not cache_path.is_file() or cache_path.stat().st_mtime < text_path.stat().st_mtime:
         count = tokenize_text(text_path, cache_path, tokenizer)
         print(f"Tokenized {text_path.name}: {count:,} tokens.")
@@ -115,7 +113,7 @@ def main():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     tokenizer_path = Path(args.tokenizer)
     if not tokenizer_path.is_file():
-        raise SystemExit(f"Missing tokenizer: {tokenizer_path}. Run scratch/build_scratch_tokenizer.py first.")
+        raise SystemExit(f"Missing tokenizer: {tokenizer_path}. Run scratch_transformer/tokenization/train_tokenizer.py first.")
     tokenizer = Tokenizer.from_file(str(tokenizer_path))
 
     output = Path(args.output)

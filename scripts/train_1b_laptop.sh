@@ -6,8 +6,8 @@
 # for the same memory bandwidth.
 #
 # Any extra arguments are passed straight through, e.g.:
-#   ./scratch/run_1b.sh --steps 20 --seq-len 128 --attention-backend flash
-#   ./scratch/run_1b.sh --device cuda --compile --amp
+#   ./scripts/train_1b_laptop.sh --steps 20 --seq-len 128 --attention-backend flash
+#   ./scripts/train_1b_laptop.sh --device cuda --compile --amp
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -21,7 +21,7 @@ export TOKENIZERS_PARALLELISM=false
 
 # Functional-equivalence and flash-backend checks ran with this env; keeping
 # it here means the numbers in the logs are reproducible.
-exec taskset -c "0-$((THREADS - 1))" "$PYTHON" -u scratch/train_1b.py \
+exec taskset -c "0-$((THREADS - 1))" "$PYTHON" -u scratch_transformer/training/pretrain_1b.py \
   --threads "$THREADS" \
   --cpu-affinity none \
   --steps 1000 \

@@ -21,11 +21,11 @@ from pathlib import Path
 
 from tokenizers import Tokenizer
 
-_ROOT = Path(__file__).resolve().parents[1]
+_ROOT = Path(__file__).resolve().parents[2]
 if str(_ROOT) not in sys.path:
     sys.path.insert(0, str(_ROOT))
 
-from scratch.data import load_or_build_tokens
+from scratch_transformer.dataset import load_or_build_tokens
 
 
 def parse_args():
@@ -42,7 +42,7 @@ def main() -> None:
     args = parse_args()
     tokenizer_path = Path(args.tokenizer)
     if not tokenizer_path.is_file():
-        raise SystemExit(f"Tokenizer not found: {tokenizer_path}. Run build_scratch_tokenizer.py.")
+        raise SystemExit(f"Tokenizer not found: {tokenizer_path}. Run scratch_transformer/tokenization/train_tokenizer.py.")
     tokenizer = Tokenizer.from_file(str(tokenizer_path))
     output = Path(args.output)
     output.mkdir(parents=True, exist_ok=True)

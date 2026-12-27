@@ -7,7 +7,7 @@ CPU path (this laptop)
 * RoPE tables cached per device/dtype instead of rebuilt in every layer.
 * Native grouped-query attention when PyTorch supports it.
 * Fused RMSNorm, optional ``torch.compile``, optional activation checkpointing.
-* From-scratch factored Adafactor (``scratch/optim.py``) stepped from a
+* From-scratch factored Adafactor (``scratch_transformer/optimizer.py``) stepped from a
   post-accumulate-grad hook: gradients are consumed and freed one parameter at
   a time, so peak RSS stays near the fp32 weight size (~4.4 GB) instead of the
   ~17 GB AdamW would need for a 1B model.
@@ -42,13 +42,13 @@ import torch
 from tokenizers import Tokenizer
 
 # Allow running this file directly from anywhere inside the project.
-_ROOT = Path(__file__).resolve().parents[1]
+_ROOT = Path(__file__).resolve().parents[2]
 if str(_ROOT) not in sys.path:
     sys.path.insert(0, str(_ROOT))
 
-from scratch.data import get_batch, load_or_build_tokens
-from scratch.optim import build_adafactor_lite, set_lr as set_lr_lite
-from scratch.scratch_model import (
+from scratch_transformer.dataset import get_batch, load_or_build_tokens
+from scratch_transformer.optimizer import build_adafactor_lite, set_lr as set_lr_lite
+from scratch_transformer.transformer import (
     ModelConfig,
     create_model,
     set_attention_backend,
@@ -296,7 +296,7 @@ def main():
     if not tokenizer_path.is_file():
         raise SystemExit(
             f"Missing tokenizer: {tokenizer_path}. Run "
-            "scratch/build_scratch_tokenizer.py --text data/common-pile-mix first."
+            "scratch_transformer/tokenization/train_tokenizer.py --text data/common-pile-mix first."
         )
     tokenizer = Tokenizer.from_file(str(tokenizer_path))
     tokenizer_vocab = tokenizer.get_vocab_size()

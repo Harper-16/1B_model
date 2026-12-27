@@ -12,7 +12,7 @@ OUT=checkpoints/scratch/scratch-1b-chat
 TARGETS=(600 1000 1500)
 
 wait_for_trainer() {
-  while pgrep -f "python3 -u scratch/finetune_1b.py" > /dev/null 2>&1; do
+  while pgrep -f "python3 -u scratch_transformer/training/finetune_1b.py" > /dev/null 2>&1; do
     sleep 60
   done
 }
@@ -30,21 +30,21 @@ for target in "${TARGETS[@]}"; do
   step="${step:-0}"
   if [ -z "$step" ]; then step=0; fi
   if [ "$step" -ge "$target" ]; then
-    echo "=== $(date) already at step $step >= $target, skipping" >> scratch/sft_overnight.log
+    echo "=== $(date) already at step $step >= $target, skipping" >> logs/sft_overnight.log
     continue
   fi
-  echo "=== $(date) starting pass to $target steps (from step $step)" >> scratch/sft_overnight.log
-  python3 -u scratch/finetune_1b.py \
+  echo "=== $(date) starting pass to $target steps (from step $step)" >> logs/sft_overnight.log
+  python3 -u scratch_transformer/training/finetune_1b.py \
     --resume "$OUT/latest.pt" \
     --output "$OUT" \
     --steps "$target" \
     --seq-len 224 --batch-size 2 --learning-rate 3e-3 \
     --threads 12 --save-interval 25 --eval-interval 50 \
-    >> scratch/sft_1b.log 2>&1
-  echo "=== $(date) pass to $target finished with exit $?" >> scratch/sft_overnight.log
+    >> logs/sft_1b.log 2>&1
+  echo "=== $(date) pass to $target finished with exit $?" >> logs/sft_overnight.log
 done
 
 wait_for_trainer
-echo "=== $(date) ALL OVERNIGHT PASSES DONE" >> scratch/sft_overnight.log
-cp -f "$OUT/latest.pt" "$OUT/final.pt" 2>>scratch/sft_overnight.log
-echo "=== $(date) final.pt updated" >> scratch/sft_overnight.log
+echo "=== $(date) ALL OVERNIGHT PASSES DONE" >> logs/sft_overnight.log
+cp -f "$OUT/latest.pt" "$OUT/final.pt" 2>>logs/sft_overnight.log
+echo "=== $(date) final.pt updated" >> logs/sft_overnight.log

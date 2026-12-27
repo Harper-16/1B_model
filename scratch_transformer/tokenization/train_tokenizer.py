@@ -128,7 +128,7 @@ def training_lines(args):
     files = [path for path in files if path.is_file()]
     if not files:
         raise SystemExit(
-            f"No corpus files found in {roots}. Run data_prep/download_common_pile.py first."
+            f"No corpus files found in {roots}. Run data_preparation/download_common_pile.py first."
         )
 
     # Give every source an equal slice of the tokenizer budget.  Small sources

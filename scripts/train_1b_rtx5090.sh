@@ -11,8 +11,8 @@
 #   * or drop --compile to save the compilation workspace
 #
 # Any extra arguments are passed through, e.g.:
-#   ./scratch/run_1b_5090.sh --batch-size 2 --grad-accum 8
-#   COMPILE=0 ./scratch/run_1b_5090.sh --tokens 163840 --save-interval 20 --eval-interval 20
+#   ./scripts/train_1b_rtx5090.sh --batch-size 2 --grad-accum 8
+#   COMPILE=0 ./scripts/train_1b_rtx5090.sh --tokens 163840 --save-interval 20 --eval-interval 20
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -22,7 +22,7 @@ if [[ "${COMPILE:-1}" == "1" ]]; then
   COMPILE_ARGS+=(--compile)
 fi
 
-exec "$PYTHON" -u scratch/train_1b.py \
+exec "$PYTHON" -u scratch_transformer/training/pretrain_1b.py \
   --device cuda \
   --optimizer adamw \
   --learning-rate 3e-4 \

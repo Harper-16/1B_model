@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Keeps a scratch 1B run going until it really reaches the target step.
 #
-#   MODE=chat      chat fine-tune   (finetune_1b.py -> scratch-1b-chat)
-#   MODE=pretrain  language pretrain (train_1b.py    -> scratch-1b)
+#   MODE=chat      chat fine-tune   (scratch_transformer/training/finetune_1b.py -> scratch-1b-chat)
+#   MODE=pretrain  language pretrain (scratch_transformer/training/pretrain_1b.py -> scratch-1b)
 #
 # This box OOM-kills python when Chrome/other apps spike memory (the kernel
 # marks terminal-spawned processes oom_score_adj=200, so ours dies first).
@@ -46,10 +46,10 @@ export OMP_NUM_THREADS="$THREADS"
 case "$MODE" in
   pretrain)
     # Video-inspired Common Pile sample, built from data/common-pile-mix by
-    # data_prep/build_common_pile_sample.py.
+    # data_preparation/build_common_pile_laptop_sample.py.
     OUT="${OUT:-checkpoints/scratch/scratch-1b-all}"
-    LOG=scratch/pretrain_1b_all.log
-    SCRIPT=scratch/train_1b.py
+    LOG=logs/pretrain_1b_all.log
+    SCRIPT=scratch_transformer/training/pretrain_1b.py
     TRAIN_TEXT="${TRAIN_TEXT:-data/common-pile-mix-laptop/train.txt}"
     VAL_TEXT="${VAL_TEXT:-data/common-pile-mix-laptop/validation.txt}"
     # One full pass over data/pretrain-all: 15,631,162 tokens / 512 per step.
@@ -63,8 +63,8 @@ case "$MODE" in
     ;;
   chat)
     OUT=checkpoints/scratch/scratch-1b-chat
-    LOG=scratch/sft_1b.log
-    SCRIPT=scratch/finetune_1b.py
+    LOG=logs/sft_1b.log
+    SCRIPT=scratch_transformer/training/finetune_1b.py
     TRAIN_TEXT=""
     VAL_TEXT=""
     TARGET="${TARGET:-3000}"
@@ -94,12 +94,12 @@ fi
 [ -n "$PY" ] || { echo "no python with torch found" >&2; exit 1; }
 
 if [ "$MODE" = pretrain ] && { [ ! -f "$TRAIN_TEXT" ] || [ ! -f "$VAL_TEXT" ]; }; then
-  echo "Missing Common Pile laptop sample. Run: $PY data_prep/build_common_pile_sample.py" >&2
+  echo "Missing Common Pile laptop sample. Run: $PY data_preparation/build_common_pile_laptop_sample.py" >&2
   exit 1
 fi
 
 log() { echo "=== $(date '+%Y-%m-%d %H:%M:%S') mode=$MODE $*" >> "$STATUS"; }
-STATUS=scratch/train_status.log
+STATUS=logs/train_status.log
 
 avail_mb() { awk '/^MemAvailable:/ {print int($2/1024)}' /proc/meminfo; }
 

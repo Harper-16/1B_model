@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Chat fine-tune the ~1B from-scratch Transformer on this machine (CPU, low RAM).
 
-Same memory strategy as scratch/train_1b.py: every parameter owns a tiny-state
+Same memory strategy as scratch_transformer/training/pretrain_1b.py: every parameter owns a tiny-state
 Adafactor optimizer that steps inside a post-accumulate-grad hook, so each
 gradient is applied and freed the moment it is produced. That keeps peak RSS
 near the fp32 weight size (~4.4 GB) instead of the ~17 GB AdamW would need for
@@ -22,13 +22,13 @@ import torch
 from tokenizers import Tokenizer
 
 # Allow running this file directly from anywhere inside the project.
-_ROOT = Path(__file__).resolve().parents[1]
+_ROOT = Path(__file__).resolve().parents[2]
 if str(_ROOT) not in sys.path:
     sys.path.insert(0, str(_ROOT))
 
-from scratch.scratch_model import ModelConfig, create_model, set_attention_backend
-from scratch.optim import build_adafactor_lite, set_lr as set_lr_lite
-from scratch.finetune_from_scratch import load_examples, make_batch
+from scratch_transformer.transformer import ModelConfig, create_model, set_attention_backend
+from scratch_transformer.optimizer import build_adafactor_lite, set_lr as set_lr_lite
+from scratch_transformer.training.chat_dataset import load_examples, make_batch
 
 DEFAULT_DATA = [
     "data/chat_sft_greet.jsonl",

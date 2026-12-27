@@ -20,16 +20,16 @@ documents; that matters for code-heavy Stack Exchange and book text.
 
 Examples:
     # quick smoke test: first shard of YouTube only
-    python3 data_prep/download_common_pile.py --sources youtube --total-chars 7000000
+    python3 data_preparation/download_common_pile.py --sources youtube --total-chars 7000000
 
     # the default 5B-token-scale mix (~20 GB of text)
-    python3 data_prep/download_common_pile.py
+    python3 data_preparation/download_common_pile.py
 
     # YouTube + Wikipedia only
-    python3 data_prep/download_common_pile.py --sources youtube,wikipedia
+    python3 data_preparation/download_common_pile.py --sources youtube,wikipedia
 
     # continue an interrupted download
-    python3 data_prep/download_common_pile.py --resume
+    python3 data_preparation/download_common_pile.py --resume
 """
 
 from __future__ import annotations

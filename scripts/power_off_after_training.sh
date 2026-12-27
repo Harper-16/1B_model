@@ -33,11 +33,11 @@ while :; do
 
   if [ "$step" -ge "$TARGET_STEP" ]; then
     # Target hit. Now be sure nothing is still writing to disk.
-    if ! pgrep -f "python3 -u scratch/finetune_1b.py" > /dev/null 2>&1 && \
-       ! pgrep -f "train_until_done.sh" > /dev/null 2>&1; then
+    if ! pgrep -f "python3 -u scratch_transformer/training/finetune_1b.py" > /dev/null 2>&1 && \
+       ! pgrep -f "supervise_training.sh" > /dev/null 2>&1; then
       log "step $step reached and trainer idle; letting the sampler finish"
-      while pgrep -f "verify_chat_sample.sh" > /dev/null 2>&1 || \
-            pgrep -f "chat_from_scratch.py" > /dev/null 2>&1; do
+      while pgrep -f "run_chat_smoke_test.sh" > /dev/null 2>&1 || \
+            pgrep -f "interactive_chat.py" > /dev/null 2>&1; do
         sleep 60
       done
       sleep 120   # give the last checkpoint write time to hit the disk

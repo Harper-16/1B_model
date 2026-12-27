@@ -14,7 +14,7 @@ The char budget is split evenly across the selected sources so every source
 contributes; --max-documents applies per source. Example (matches the runbook
 in docs/How to Build a 1B Language Model.md):
 
-    python data_prep/download_pretrain_data.py --max-documents 12000 --max-total-chars 25000000
+    python3 data_preparation/download_pretrain_data.py --max-documents 12000 --max-total-chars 25000000
 """
 
 from __future__ import annotations

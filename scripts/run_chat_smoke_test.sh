@@ -13,8 +13,8 @@ MODEL=checkpoints/scratch/scratch-1b-chat/latest.pt
   # Wait for the trainer AND the supervisor: the supervisor stays alive between
   # passes, so sampling while only the trainer is gone would race into the next
   # pass and OOM the box.
-  while pgrep -f "python3 -u scratch/finetune_1b.py" > /dev/null 2>&1 || \
-        pgrep -f "run_overnight_sft.sh" > /dev/null 2>&1; do
+  while pgrep -f "python3 -u scratch_transformer/training/finetune_1b.py" > /dev/null 2>&1 || \
+        pgrep -f "supervise_chat_finetune.sh" > /dev/null 2>&1; do
     sleep 120
   done
 } >> "$OUT" 2>&1
@@ -22,7 +22,7 @@ MODEL=checkpoints/scratch/scratch-1b-chat/latest.pt
 {
   echo "=== $(date) training idle; sampling from $MODEL"
   printf 'hi\nhow are you\nwhat are you\nmy name is sam\nwhat is 2 + 2\ntell me a joke\nbye\n/exit\n' | \
-    python3 scratch/chat_from_scratch.py \
+    python3 scratch_transformer/chat/interactive_chat.py \
       --model "$MODEL" --threads 8 --no-knowledge --no-relevance-filter --max-new-tokens 60
   echo "=== sampling finished $(date) with exit $?"
 } >> "$OUT" 2>&1

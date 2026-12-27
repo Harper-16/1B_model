@@ -10,13 +10,13 @@ import torch
 from tokenizers import Tokenizer
 
 # Allow running this file directly from anywhere inside the project.
-_ROOT = Path(__file__).resolve().parents[1]
+_ROOT = Path(__file__).resolve().parents[2]
 if str(_ROOT) not in sys.path:
     sys.path.insert(0, str(_ROOT))
 
-from scratch.scratch_model import ModelConfig, create_model, set_attention_backend
-from common.conversation_helpers import answer_arithmetic, handle_conversation, soften_unrelated_question_reply
-from common.knowledge_store import KnowledgeStore, SYSTEM_PROMPT, format_grounded_question
+from scratch_transformer.transformer import ModelConfig, create_model, set_attention_backend
+from scratch_transformer.chat.conversation_helpers import answer_arithmetic, handle_conversation, soften_unrelated_question_reply
+from scratch_transformer.chat.knowledge_store import KnowledgeStore, SYSTEM_PROMPT, format_grounded_question
 
 
 def parse_args():
@@ -40,7 +40,7 @@ def parse_args():
     parser.add_argument("--top-k", type=int, default=40)
     parser.add_argument("--conversation-helpers", action="store_true", help="Enable optional preset replies for common greetings, feelings, names, and arithmetic.")
     parser.add_argument("--no-relevance-filter", action="store_true", help="Keep longer answers even if they share no words with an information question.")
-    parser.add_argument("--knowledge-db", default="data/squad_knowledge.sqlite3", help="Local Wikipedia passage index created by data_prep/prepare_grounded_qa.py.")
+    parser.add_argument("--knowledge-db", default="data/squad_knowledge.sqlite3", help="Local Wikipedia passage index created by data_preparation/prepare_grounded_qa.py.")
     parser.add_argument("--no-knowledge", action="store_true", help="Disable local passage search and use only the Transformer.")
     return parser.parse_args()
 
@@ -142,7 +142,7 @@ def main():
     if knowledge is not None:
         print(f"Local knowledge: {knowledge.passage_count():,} searchable passages.")
     else:
-        print("Local knowledge: not loaded; run data_prep/prepare_grounded_qa.py to add factual sources.")
+        print("Local knowledge: not loaded; run data_preparation/prepare_grounded_qa.py to add factual sources.")
     print("Commands: /clear, /exit")
     history = [("system", SYSTEM_PROMPT)]
     remembered_name = None

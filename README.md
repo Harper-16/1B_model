@@ -31,7 +31,7 @@ The repository currently contains:
 - A 29 MB SQLite knowledge index at `data/squad_knowledge.sqlite3`.
 - A downloaded, seven-source Common Pile mix under `data/common-pile-mix/`.
 - 1B pretraining checkpoints under `checkpoints/scratch/scratch-1b/` and `checkpoints/scratch/scratch-1b-all/`.
-- A chat data format usable by `scratch/finetune_1b.py`.
+- A chat data format usable by `scratch_transformer/training/finetune_1b.py`.
 
 There is no chat fine-tuned `final.pt` included by default. Before chat, train a chat checkpoint or place an existing compatible checkpoint at one of these locations:
 
@@ -43,7 +43,7 @@ The chat script uses the first existing path from that list. If `--model` is omi
 
 ## Architecture
 
-The implementation in `scratch/scratch_model.py` is a GPT-style decoder-only Transformer with:
+The implementation in `scratch_transformer/transformer.py` is a GPT-style decoder-only Transformer with:
 
 - Causal multi-head or grouped-query self-attention.
 - Rotary position embeddings (RoPE).
@@ -68,7 +68,7 @@ The default small configuration is:
 | Dropout | 0.1 |
 | Approximate parameters | 17M |
 
-The 1B recipe in `scratch/train_1b.py` defaults to width 2048, 23 layers, 16 attention heads, 4 key/value heads, feed-forward width 5504, and the 32k tokenizer. It is approximately 1.086B parameters.
+The 1B recipe in `scratch_transformer/training/pretrain_1b.py` defaults to width 2048, 23 layers, 16 attention heads, 4 key/value heads, feed-forward width 5504, and the 32k tokenizer. It is approximately 1.086B parameters.
 
 Every attention layer calls `torch.nn.functional.scaled_dot_product_attention`, which is PyTorch's FlashAttention path. On CUDA, `auto` selects FlashAttention-2; on recent CPU builds the fused FlashAttention kernel is also available. Pass `--attention-backend flash` to force it, or `efficient`/`math` to compare.
 
@@ -87,30 +87,45 @@ Special tokenizer tokens are:
 
 ```text
 README.md
-scratch/
-  scratch_model.py             Transformer implementation
-  build_scratch_tokenizer.py   Byte-level BPE tokenizer builder
-  train_from_scratch.py        Small from-random pretrainer
-  train_1b.py                  Low-RAM ~1B pretrainer
-  finetune_from_scratch.py     Small-model chat fine-tuning
-  finetune_1b.py               Low-RAM ~1B chat fine-tuning
-  chat_from_scratch.py         Interactive chat program
-  train_until_done.sh          Resume-aware pretraining/chat supervisor
-  run_overnight_sft.sh         Multi-pass 1B chat fine-tune supervisor
-  verify_chat_sample.sh        Wait and run a fixed chat smoke test
-common/
-  conversation_helpers.py      Optional preset everyday replies and arithmetic
-  knowledge_store.py           Read-only SQLite FTS knowledge search
-data_prep/
-  download_pretrain_data.py    Stream FineWeb-Edu and Wikitext
+scratch_transformer/
+  transformer.py                  Transformer architecture
+  dataset.py                      Corpus discovery, tokenization, and batching
+  optimizer.py                    Low-RAM AdafactorLite optimizer
+  tokenization/
+    train_tokenizer.py            Byte-level BPE tokenizer builder
+    tokenize_corpus.py            Build contiguous uint16 token caches
+  training/
+    chat_dataset.py               Shared chat-example loading and batching
+    pretrain_small.py             17M from-random pretrainer
+    pretrain_1b.py                Low-RAM ~1B pretrainer
+    finetune_small.py             Small-model chat fine-tuning
+    finetune_1b.py                Low-RAM ~1B chat fine-tuning
+  chat/
+    interactive_chat.py           Interactive chat CLI
+    conversation_helpers.py       Optional preset everyday replies and arithmetic
+    knowledge_store.py            Read-only SQLite FTS knowledge search
+data_preparation/
+  download_pretrain_data.py       Stream FineWeb-Edu and Wikitext
+  download_common_pile.py         Download the seven-source Common Pile mix
+  build_common_pile_laptop_sample.py  Make the laptop-sized 25M-char sample
+scripts/
+  train_1b_laptop.sh              CPU-tuned ~1B pretraining launcher
+  train_1b_rtx5090.sh             RTX 5090 ~1B pretraining launcher
+  supervise_training.sh           Resume-aware pretraining/chat supervisor
+  supervise_chat_finetune.sh      Multi-pass 1B chat fine-tune supervisor
+  run_chat_smoke_test.sh          Wait and run a fixed chat smoke test
+  power_off_after_training.sh     Power off only after the target step is saved
 data/
-  pretrain-25m/                25M-character pretraining split
-  pretrain-all/                Full available pretraining split
-  *sft*.jsonl and other JSONL  Chat fine-tuning conversations
-  squad_knowledge.sqlite3      Local FTS passage index
-  scratch_tokenizer.json        Trained tokenizer
-checkpoints/scratch/            Pretraining and fine-tuning checkpoints
-logs/                           Training and chat output logs
+  pretrain-25m/                   25M-character pretraining split
+  pretrain-all/                   Full available pretraining split
+  common-pile-mix/                Seven-source Common Pile corpus (~20 GB text)
+  common-pile-mix-laptop/         Laptop-sized sample of the Common Pile mix
+  *sft*.jsonl and other JSONL     Chat fine-tuning conversations
+  squad_knowledge.sqlite3         Local FTS passage index
+  scratch_tokenizer.json          Original 8k tokenizer
+  tokenizer_32k.json              Upgraded 32k tokenizer
+checkpoints/scratch/              Pretraining and fine-tuning checkpoints
+logs/                             Training and chat output logs
 ```
 
 ## Requirements
@@ -130,14 +145,14 @@ python3 -m pip install torch tokenizers numpy datasets
 
 For CUDA, install the PyTorch build that matches the host's NVIDIA driver/CUDA setup. The chat script can verify availability and prints a clear error for `--device cuda` when no GPU is visible.
 
-Run commands from `/home/player6/model`, or any directory, as `scratch/chat_from_scratch.py` and the Python modules insert the repository root into `sys.path`.
+Run commands from the repository root (for example `~/Projects/ai/model`). The Python entry points add the repository root to `sys.path`, so package imports work when they are launched by path.
 
 ## Quick start
 
 Make sure a compatible chat checkpoint exists, then run:
 
 ```bash
-python3 scratch/chat_from_scratch.py
+python3 scratch_transformer/chat/interactive_chat.py
 ```
 
 The default command:
@@ -155,7 +170,7 @@ The default command:
 Example with an explicit checkpoint and CPU:
 
 ```bash
-python3 scratch/chat_from_scratch.py \
+python3 scratch_transformer/chat/interactive_chat.py \
   --model checkpoints/scratch/scratch-1b-chat/final.pt \
   --device cpu \
   --threads 8
@@ -165,22 +180,22 @@ Useful modes:
 
 ```bash
 # Optional preset replies for greetings, feelings, names, and arithmetic
-python3 scratch/chat_from_scratch.py --conversation-helpers
+python3 scratch_transformer/chat/interactive_chat.py --conversation-helpers
 
 # Disable local passage retrieval
-python3 scratch/chat_from_scratch.py --no-knowledge
+python3 scratch_transformer/chat/interactive_chat.py --no-knowledge
 
 # Disable the optional Transformer relevance filter
-python3 scratch/chat_from_scratch.py --conversation-helpers --no-relevance-filter
+python3 scratch_transformer/chat/interactive_chat.py --conversation-helpers --no-relevance-filter
 
 # Deterministic generation
-python3 scratch/chat_from_scratch.py --temperature 0 --top-k 0
+python3 scratch_transformer/chat/interactive_chat.py --temperature 0 --top-k 0
 ```
 
 An explicit CUDA run:
 
 ```bash
-python3 scratch/chat_from_scratch.py --device cuda
+python3 scratch_transformer/chat/interactive_chat.py --device cuda
 ```
 
 ## Chat interface
@@ -206,7 +221,7 @@ Recent history is retained according to `--history-turns`. The system prompt is 
 The downloader streams public datasets instead of materializing all of them in memory:
 
 ```bash
-python3 data_prep/download_pretrain_data.py \
+python3 data_preparation/download_pretrain_data.py \
   --output data/pretrain-all \
   --sources fineweb-edu,wikitext \
   --max-documents 12000 \
@@ -231,7 +246,7 @@ Long or short documents, duplicate hashes, and inaccessible sources are reported
 The tokenizer builder needs a pretraining text file and optionally reads JSONL chat data:
 
 ```bash
-python3 scratch/build_scratch_tokenizer.py \
+python3 scratch_transformer/tokenization/train_tokenizer.py \
   --text data/pretrain/train.txt \
   --chat-data data/ultrachat.jsonl \
   --output data/scratch_tokenizer.json \
@@ -249,7 +264,7 @@ The existing chat scripts expect the chat special tokens to be in the tokenizer.
 Pretrain the laptop-scale model:
 
 ```bash
-python3 scratch/train_from_scratch.py \
+python3 scratch_transformer/training/pretrain_small.py \
   --train-text data/pretrain/train.txt \
   --validation-text data/pretrain/validation.txt \
   --tokenizer data/scratch_tokenizer.json \
@@ -265,7 +280,7 @@ Training uses AdamW, warmup, cosine decay, gradient clipping, validation, resuma
 Resume:
 
 ```bash
-python3 scratch/train_from_scratch.py \
+python3 scratch_transformer/training/pretrain_small.py \
   --resume checkpoints/scratch/scratch-17m/latest.pt \
   --output checkpoints/scratch/scratch-17m \
   --steps 6000
@@ -282,7 +297,7 @@ The 32k tokenizer is at `data/tokenizer_32k.json`.
 Pretrain the 1B architecture with the tuned laptop settings:
 
 ```bash
-./scratch/run_1b.sh
+./scripts/train_1b_laptop.sh
 ```
 
 The script exports `OMP_NUM_THREADS=8`, pins the process to CPUs 0-7, enables
@@ -291,22 +306,22 @@ when one exists. Extra arguments pass through:
 
 ```bash
 # Short benchmark: measure real tokens/second on this machine
-./scratch/run_1b.sh --steps 3 --seq-len 128
+./scripts/train_1b_laptop.sh --steps 3 --seq-len 128
 
 # Force the fused FlashAttention kernel instead of auto-selection
-./scratch/run_1b.sh --attention-backend flash
+./scripts/train_1b_laptop.sh --attention-backend flash
 
 # Run on a rented CUDA GPU with bf16 + torch.compile
-./scratch/run_1b.sh --device cuda --amp --compile
+./scripts/train_1b_laptop.sh --device cuda --amp --compile
 
 # Consume the entire 5.14B-token cache (one full pass; GPU only in practice)
-./scratch/run_1b.sh --tokens 5138943185 --device cuda --amp --compile
+./scripts/train_1b_laptop.sh --tokens 5138943185 --device cuda --amp --compile
 ```
 
 Equivalent direct command:
 
 ```bash
-python3 scratch/train_1b.py \
+python3 scratch_transformer/training/pretrain_1b.py \
   --output checkpoints/scratch/scratch-1b-common-pile \
   --tokenizer data/tokenizer_32k.json \
   --train-text data/common-pile-mix \
@@ -364,7 +379,7 @@ the full run:
 Run it with:
 
 ```bash
-./scratch/run_1b_5090.sh
+./scripts/train_1b_rtx5090.sh
 ```
 
 The script uses bf16 autocast, fused AdamW, gradient clipping, gradient
@@ -390,7 +405,7 @@ Chat JSONL rows must contain a `messages` list:
 For the small model:
 
 ```bash
-python3 scratch/finetune_from_scratch.py \
+python3 scratch_transformer/training/finetune_small.py \
   --data data/chat_sft_greet.jsonl \
   --pretrained checkpoints/scratch/scratch-17m/final.pt \
   --output checkpoints/scratch/scratch-chat \
@@ -416,7 +431,7 @@ data/conversation_mix.jsonl
 Run fine-tuning from the pretraining checkpoint:
 
 ```bash
-python3 scratch/finetune_1b.py \
+python3 scratch_transformer/training/finetune_1b.py \
   --steps 300 \
   --seq-len 256 \
   --batch-size 2 \
@@ -428,7 +443,7 @@ Defaults: the newest `scratch-1b-common-pile` checkpoint, `data/tokenizer_32k.js
 and `checkpoints/scratch/scratch-1b-common-pile-chat`. To use selected/repeated datasets:
 
 ```bash
-python3 scratch/finetune_1b.py \
+python3 scratch_transformer/training/finetune_1b.py \
   --data data/chat_sft_greet.jsonl \
   --data data/greet_fix.jsonl \
   --pretrained checkpoints/scratch/scratch-1b-common-pile/final.pt \
@@ -448,7 +463,7 @@ The 1B fine-tuner:
 
 ## Knowledge grounding
 
-`common/knowledge_store.py` opens `data/squad_knowledge.sqlite3` read-only and searches its SQLite FTS table for a passage.
+`scratch_transformer/chat/knowledge_store.py` opens `data/squad_knowledge.sqlite3` read-only and searches its SQLite FTS table for a passage.
 
 A retrieval is attempted for questions with at least three words and non-stopword terms. It:
 
@@ -471,7 +486,7 @@ No `prepare_grounded_qa.py` script is currently present in this checkout. The ex
 Disable grounding with:
 
 ```bash
-python3 scratch/chat_from_scratch.py --no-knowledge
+python3 scratch_transformer/chat/interactive_chat.py --no-knowledge
 ```
 
 ## Conversation helpers
@@ -531,7 +546,7 @@ CPU thread tuning:
   batch size 2; batch size 4 improved measured throughput to about 11 tokens/s
   at 12 threads. Adjust `--threads` and `--batch-size` for responsiveness or
   memory pressure.
-- The `MALLOC_ARENA_MAX=2` and `OMP_NUM_THREADS` settings in `train_until_done.sh` reduce runtime memory fragmentation.
+- The `MALLOC_ARENA_MAX=2` and `OMP_NUM_THREADS` settings in `supervise_training.sh` reduce runtime memory fragmentation.
 
 CUDA is used automatically for chat and training if available. The 1B CPU scripts are also coded to use CUDA when detected, even though the primary intended environment is low-RAM CPU training.
 
@@ -543,12 +558,12 @@ The general supervisor supports pretraining or chat:
 
 ```bash
 MODE=pretrain THREADS=8 TARGET=30530 \
-  bash scratch/train_until_done.sh
+  bash scripts/supervise_training.sh
 ```
 
 ```bash
 MODE=chat THREADS=8 TARGET=3000 \
-  bash scratch/train_until_done.sh
+  bash scripts/supervise_training.sh
 ```
 
 It:
@@ -559,18 +574,18 @@ It:
 - Retries interrupted or OOM-killed runs.
 - Gives up after 12 consecutive failed attempts.
 - Resets the attempt counter after successful checkpoint progress.
-- Reads status into `scratch/train_status.log`.
+- Reads status into `logs/train_status.log`.
 
 Override its Python interpreter:
 
 ```bash
-PY=/home/player6/venv/bin/python3 MODE=pretrain bash scratch/train_until_done.sh
+PY=/home/player6/venv/bin/python3 MODE=pretrain bash scripts/supervise_training.sh
 ```
 
 ### Overnight chat passes
 
 ```bash
-bash scratch/run_overnight_sft.sh
+bash scripts/supervise_chat_finetune.sh
 ```
 
 It advances the `scratch-1b-chat/latest.pt` checkpoint toward step targets 600, 1000, and 1500, resumes after failures, and copies the last checkpoint to `final.pt`.
@@ -580,14 +595,14 @@ It advances the `scratch-1b-chat/latest.pt` checkpoint toward step targets 600, 
 After training is idle:
 
 ```bash
-bash scratch/verify_chat_sample.sh
+bash scripts/run_chat_smoke_test.sh
 ```
 
 The script waits for active fine-tuning and the overnight supervisor, sends fixed prompts to `scratch-1b-chat/latest.pt`, and appends output to `logs/chat_sample.log`.
 
 ## Generation options
 
-`chat_from_scratch.py` exposes:
+`interactive_chat.py` exposes:
 
 | Option | Default | Purpose |
 |---|---:|---|
@@ -618,13 +633,13 @@ No compatible chat checkpoint exists. Pass `--model` explicitly or train/restore
 Build the 32k tokenizer (or restore `data/tokenizer_32k.json`):
 
 ```bash
-python3 scratch/build_scratch_tokenizer.py \
+python3 scratch_transformer/tokenization/train_tokenizer.py \
   --text data/common-pile-mix \
   --output data/tokenizer_32k.json \
   --vocab-size 32768
 ```
 
-Then rebuild the token cache with `scratch/tokenize_corpus.py` if the corpus
+Then rebuild the token cache with `scratch_transformer/tokenization/tokenize_corpus.py` if the corpus
 changed.
 
 ### `CUDA was requested, but PyTorch cannot see a CUDA GPU`
@@ -636,7 +651,7 @@ The process cannot see a usable GPU. Use `--device cpu`, or install and select a
 Download or create the requested train/validation text pair:
 
 ```bash
-python3 data_prep/download_pretrain_data.py \
+python3 data_preparation/download_pretrain_data.py \
   --output data/pretrain-25m \
   --max-documents 12000 \
   --max-total-chars 25000000
@@ -645,7 +660,7 @@ python3 data_prep/download_pretrain_data.py \
 ### Out of memory during 1B training
 
 - Stop interactive applications with large memory use.
-- Use `scratch/train_until_done.sh`, which lowers the trainer's OOM priority.
+- Use `scripts/supervise_training.sh`, which lowers the trainer's OOM priority.
 - Lower `--batch-size`.
 - Lower `--seq-len`.
 - Reduce `--threads`; more threads do not always improve throughput.
