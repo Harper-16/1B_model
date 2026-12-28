@@ -1,11 +1,30 @@
-# Scratch Transformer Chat
+# Scratch Transformer — A Language Model Built From Zero
 
-This project trains and runs a small decoder-only Transformer language model entirely from random initialization. It includes local text/token corpus preparation, a 17M-parameter laptop-scale model, a configurable ~1.08B-parameter model, chat fine-tuning, CPU and CUDA inference, and an optional local Wikipedia/SQuAD knowledge index.
+**Who I am:** I'm **player6** ([@Harper-16](https://github.com/Harper-16)) — I'm not waiting to grow up to start building the future, so I'm building a GPT-style decoder-only language model completely from scratch, in public, one milestone at a time.  
+**Status:** ✅ **15M trained** · 🔨 **150M next** · 🎯 **1B goal** — no pretrained weights, no borrowed brains, no shortcuts.
 
-The project is designed to run from the repository root. It does not download a pretrained model for chat: the model weights in `checkpoints/` are checkpoints produced by the included training scripts.
+> **The 10-second pitch:** Most repos fine-tune somebody else's giant model. This repo is the entire ladder — data pipelines, tokenizer, Transformer, low-RAM optimizer, pretraining, chat fine-tuning, training supervisors, and an interactive chat CLI — for a model that starts as pure random noise and learns to talk.
+
+## The 30-second tour
+
+| Milestone | Status | What it is |
+|---|---|---|
+| **15M** | ✅ **Trained** | A **15,735,168-parameter** decoder-only Transformer: 8 layers, width 384, 6 attention heads / 2 KV heads, 512-token context, 8k byte-level BPE tokenizer. Small enough to understand end to end, real enough to chat back. |
+| **150M** | 🔨 **Next** | The next rung on the ladder — the same from-scratch pipeline, scaled up with every lesson learned at 15M. |
+| **1B** | 🎯 **Goal** | The destination: a **~1.086B-parameter** Transformer (23 layers, width 2048, 16 heads / 4 KV heads, 32k tokenizer) with a 5.14B-token Common Pile cache, a low-RAM CPU path, and an RTX 5090 recipe already in the repo. |
+
+## Why this repo is different
+
+- 🧬 **From-scratch DNA.** Every weight is initialized randomly and trained here. No `from_pretrained()`, no hidden downloads, no borrowed checkpoints.
+- 💻 **Laptop-first engineering.** The 1B trainer keeps peak RAM near the 4.4 GB of fp32 weights instead of the ~17 GB AdamW would demand — by stepping a per-parameter factored Adafactor optimizer inside backward, freeing gradients the moment they are produced.
+- 📊 **Brutally honest numbers.** We measure, publish, and embrace the results that hurt: the full 5.14B-token 1B pass would take **65–78 years** on this laptop, but roughly **4–6 days** on a single RTX 5090. Knowing the math is half the fun.
+- 🧰 **The whole pipeline, not a notebook fragment.** Downloaders, tokenizer training, uint16 token caches, pretraining, chat fine-tuning, resume-aware supervisors, power-off-after-training, SQLite knowledge grounding, and a real chat CLI.
+- 🧠 **Readable size, serious techniques.** RoPE, RMSNorm, SwiGLU, grouped-query attention, FlashAttention via SDPA, memory-mapped checkpoints, bf16/AMP, `torch.compile` — in code short enough to actually read.
 
 ## Contents
 
+- [The 30-second tour](#the-30-second-tour)
+- [Why this repo is different](#why-this-repo-is-different)
 - [Project status](#project-status)
 - [Architecture](#architecture)
 - [Repository layout](#repository-layout)
@@ -16,22 +35,31 @@ The project is designed to run from the repository root. It does not download a 
 - [Training](#training)
 - [Chat fine-tuning](#chat-fine-tuning)
 - [Knowledge grounding](#knowledge-grounding)
+- [Conversation helpers](#conversation-helpers)
 - [Checkpoint format](#checkpoint-format)
 - [Memory and performance](#memory-and-performance)
 - [Long-running training](#long-running-training)
+- [Generation options](#generation-options)
 - [Troubleshooting](#troubleshooting)
 
 ## Project status
 
+**Current chapter:** ✅ **15M trained** → 🔨 **150M next** → 🎯 **1B goal**.
+
 The repository currently contains:
 
-- A byte-level BPE tokenizer at `data/scratch_tokenizer.json`.
+- A **15M trained small model** configuration and checkpoints workflow. The default small config is exactly **15,735,168 parameters** (the default output directory keeps the historical name `checkpoints/scratch/scratch-17m` for compatibility).
+- A byte-level BPE tokenizer at `data/scratch_tokenizer.json` and an upgraded 32k tokenizer at `data/tokenizer_32k.json`.
 - Pretraining splits in `data/pretrain-25m/` and `data/pretrain-all/`.
 - Six JSONL chat/SFT datasets in `data/`.
 - A 29 MB SQLite knowledge index at `data/squad_knowledge.sqlite3`.
 - A downloaded, seven-source Common Pile mix under `data/common-pile-mix/`.
 - 1B pretraining checkpoints under `checkpoints/scratch/scratch-1b/` and `checkpoints/scratch/scratch-1b-all/`.
 - A chat data format usable by `scratch_transformer/training/finetune_1b.py`.
+
+The project is designed to run from the repository root. It does not download a pretrained model for chat: the model weights in `checkpoints/` are checkpoints produced by the included training scripts.
+
+**GitHub gets code only.** The large local assets — `data/` (corpus, tokenizers, datasets) and `checkpoints/` (model weights and token caches) — are ignored via `.gitignore` and stay on the machine.
 
 There is no chat fine-tuned `final.pt` included by default. Before chat, train a chat checkpoint or place an existing compatible checkpoint at one of these locations:
 
@@ -66,7 +94,7 @@ The default small configuration is:
 | Feed-forward width | 1,024 |
 | Context length | 512 |
 | Dropout | 0.1 |
-| Approximate parameters | 17M |
+| Parameters | **15,735,168 (~15M)** |
 
 The 1B recipe in `scratch_transformer/training/pretrain_1b.py` defaults to width 2048, 23 layers, 16 attention heads, 4 key/value heads, feed-forward width 5504, and the 32k tokenizer. It is approximately 1.086B parameters.
 
@@ -86,46 +114,57 @@ Special tokenizer tokens are:
 ## Repository layout
 
 ```text
-README.md
+README.md                             This file
+.gitignore                            Keeps data/, checkpoints/, and caches out of git
 scratch_transformer/
-  transformer.py                  Transformer architecture
-  dataset.py                      Corpus discovery, tokenization, and batching
-  optimizer.py                    Low-RAM AdafactorLite optimizer
+  __init__.py                         Package marker
+  transformer.py                      Transformer architecture
+  dataset.py                          Corpus discovery, tokenization, and batching
+  optimizer.py                        Low-RAM AdafactorLite optimizer
   tokenization/
-    train_tokenizer.py            Byte-level BPE tokenizer builder
-    tokenize_corpus.py            Build contiguous uint16 token caches
+    __init__.py                       Package marker
+    train_tokenizer.py                Byte-level BPE tokenizer builder
+    tokenize_corpus.py                Build contiguous uint16 token caches
   training/
-    chat_dataset.py               Shared chat-example loading and batching
-    pretrain_small.py             17M from-random pretrainer
-    pretrain_1b.py                Low-RAM ~1B pretrainer
-    finetune_small.py             Small-model chat fine-tuning
-    finetune_1b.py                Low-RAM ~1B chat fine-tuning
+    __init__.py                       Package marker
+    chat_dataset.py                   Shared chat-example loading and batching
+    pretrain_small.py                 15M from-random pretrainer
+    pretrain_1b.py                    Low-RAM ~1B pretrainer
+    finetune_small.py                 Small-model chat fine-tuning
+    finetune_1b.py                    Low-RAM ~1B chat fine-tuning
   chat/
-    interactive_chat.py           Interactive chat CLI
-    conversation_helpers.py       Optional preset everyday replies and arithmetic
-    knowledge_store.py            Read-only SQLite FTS knowledge search
+    __init__.py                       Package marker
+    interactive_chat.py               Interactive chat CLI
+    conversation_helpers.py           Optional preset everyday replies and arithmetic
+    knowledge_store.py                Read-only SQLite FTS knowledge search
 data_preparation/
-  download_pretrain_data.py       Stream FineWeb-Edu and Wikitext
-  download_common_pile.py         Download the seven-source Common Pile mix
+  download_pretrain_data.py           Stream FineWeb-Edu and Wikitext
+  download_common_pile.py             Download the seven-source Common Pile mix
   build_common_pile_laptop_sample.py  Make the laptop-sized 25M-char sample
 scripts/
-  train_1b_laptop.sh              CPU-tuned ~1B pretraining launcher
-  train_1b_rtx5090.sh             RTX 5090 ~1B pretraining launcher
-  supervise_training.sh           Resume-aware pretraining/chat supervisor
-  supervise_chat_finetune.sh      Multi-pass 1B chat fine-tune supervisor
-  run_chat_smoke_test.sh          Wait and run a fixed chat smoke test
-  power_off_after_training.sh     Power off only after the target step is saved
+  train_1b_laptop.sh                  CPU-tuned ~1B pretraining launcher
+  train_1b_rtx5090.sh                 RTX 5090 ~1B pretraining launcher
+  supervise_training.sh               Resume-aware pretraining/chat supervisor
+  supervise_chat_finetune.sh          Multi-pass 1B chat fine-tune supervisor
+  run_chat_smoke_test.sh              Wait and run a fixed chat smoke test
+  power_off_after_training.sh         Power off only after the target step is saved
+logs/
+  *.log                               Training, tokenization, and chat output logs
+```
+
+Local-only (ignored by git, never uploaded):
+
+```text
 data/
-  pretrain-25m/                   25M-character pretraining split
-  pretrain-all/                   Full available pretraining split
-  common-pile-mix/                Seven-source Common Pile corpus (~20 GB text)
-  common-pile-mix-laptop/         Laptop-sized sample of the Common Pile mix
-  *sft*.jsonl and other JSONL     Chat fine-tuning conversations
-  squad_knowledge.sqlite3         Local FTS passage index
-  scratch_tokenizer.json          Original 8k tokenizer
-  tokenizer_32k.json              Upgraded 32k tokenizer
-checkpoints/scratch/              Pretraining and fine-tuning checkpoints
-logs/                             Training and chat output logs
+  pretrain-25m/                       25M-character pretraining split
+  pretrain-all/                       Full available pretraining split
+  common-pile-mix/                    Seven-source Common Pile corpus (~20 GB text)
+  common-pile-mix-laptop/             Laptop-sized sample of the Common Pile mix
+  *sft*.jsonl and other JSONL        Chat fine-tuning conversations
+  squad_knowledge.sqlite3             Local FTS passage index
+  scratch_tokenizer.json              Original 8k tokenizer
+  tokenizer_32k.json                  Upgraded 32k tokenizer
+checkpoints/scratch/                  Pretraining and fine-tuning checkpoints
 ```
 
 ## Requirements
@@ -259,7 +298,7 @@ The existing chat scripts expect the chat special tokens to be in the tokenizer.
 
 ## Training
 
-### Small model from scratch
+### Small model from scratch (15M)
 
 Pretrain the laptop-scale model:
 
@@ -286,7 +325,7 @@ python3 scratch_transformer/training/pretrain_small.py \
   --steps 6000
 ```
 
-The 17M trainer saves `latest.pt` at regular intervals and `final.pt` at the final step.
+The small-model trainer saves `latest.pt` at regular intervals and `final.pt` at the final step. The default directory name `scratch-17m` is kept for compatibility with existing scripts and checkpoints; the actual default model has **15,735,168 parameters (~15M)**.
 
 ### ~1B model from scratch
 
@@ -678,3 +717,7 @@ Verify that `data/squad_knowledge.sqlite3` exists and can be opened. Use `--no-k
 - Increase the recent history window with `--history-turns`.
 - Enable `--conversation-helpers` for reliable everyday small-talk patterns.
 - Treat the scratch model as a learning experiment: generated factual claims require knowledge grounding or independent verification.
+
+---
+
+**15M ✅ → 150M 🔨 → 1B 🎯** — building a language model from zero, in public. Star or watch the repo to follow the climb.

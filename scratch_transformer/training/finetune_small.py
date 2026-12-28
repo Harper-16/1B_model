@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chat fine-tune the small 17M Scratch Transformer on JSONL conversations."""
+"""Chat fine-tune the small 15M Scratch Transformer on JSONL conversations."""
 
 import argparse
 import os

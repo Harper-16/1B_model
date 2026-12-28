@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pretrain the small 17M Scratch Transformer from random weights on local text."""
+"""Pretrain the small 15M Scratch Transformer from random weights on local text."""
 
 import argparse
 import math
